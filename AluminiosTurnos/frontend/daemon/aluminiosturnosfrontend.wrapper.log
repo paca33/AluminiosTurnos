@@ -1,0 +1,1208 @@
+2026-02-24 12:21:42 - Starting C:\Program Files\nodejs\node.exe  --harmony --max_old_space_size=2048 C:\AluminiosTurnos\frontend\node_modules\node-windows\lib\wrapper.js --file C:\AluminiosTurnos\frontend\server-frontend.js --scriptoptions= --log "Aluminios Turnos Frontend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2026-02-24 12:21:42 - Started 19976
+2026-02-24 12:43:07 - Stopping aluminiosturnosfrontend.exe
+2026-02-24 12:43:07 - ProcessKill 19976
+2026-02-24 12:43:07 - Found child process: 6648 Name: conhost.exe
+2026-02-24 12:43:07 - Found child process: 6240 Name: node.exe
+2026-02-24 12:43:07 - Stopping process 6648
+2026-02-24 12:43:07 - Send SIGINT 6648
+2026-02-24 12:43:07 - SIGINT to 6648 failed - Killing as fallback
+2026-02-24 12:43:07 - Found child process: 18540 Name: cmd.exe
+2026-02-24 12:43:07 - Found child process: 11036 Name: conhost.exe
+2026-02-24 12:43:07 - Found child process: 11248 Name: node.exe
+2026-02-24 12:43:08 - Stopping process 11036
+2026-02-24 12:43:08 - Send SIGINT 11036
+2026-02-24 12:43:08 - SIGINT to 11036 failed - Killing as fallback
+2026-02-24 12:43:08 - Found child process: 12616 Name: cmd.exe
+2026-02-24 12:43:08 - Found child process: 12388 Name: node.exe
+2026-02-24 12:43:08 - Stopping process 12388
+2026-02-24 12:43:08 - Send SIGINT 12388
+2026-02-24 12:43:08 - SIGINT to 12388 failed - Killing as fallback
+2026-02-24 12:43:08 - Stopping process 12616
+2026-02-24 12:43:08 - Send SIGINT 12616
+2026-02-24 12:43:08 - SIGINT to 12616 failed - Killing as fallback
+2026-02-24 12:43:08 - Stopping process 11248
+2026-02-24 12:43:08 - Send SIGINT 11248
+2026-02-24 12:43:08 - SIGINT to 11248 failed - Killing as fallback
+2026-02-24 12:43:08 - Stopping process 18540
+2026-02-24 12:43:08 - Send SIGINT 18540
+2026-02-24 12:43:08 - SIGINT to 18540 failed - Killing as fallback
+2026-02-24 12:43:08 - Stopping process 6240
+2026-02-24 12:43:08 - Send SIGINT 6240
+2026-02-24 12:43:08 - SIGINT to 6240 failed - Killing as fallback
+2026-02-24 12:43:08 - Stopping process 19976
+2026-02-24 12:43:08 - Send SIGINT 19976
+2026-02-24 12:43:08 - SIGINT to 19976 failed - Killing as fallback
+2026-02-24 12:43:08 - Finished aluminiosturnosfrontend.exe
+2026-02-24 12:43:46 - Starting C:\Program Files\nodejs\node.exe  --harmony --max_old_space_size=2048 C:\AluminiosTurnos\frontend\node_modules\node-windows\lib\wrapper.js --file C:\AluminiosTurnos\frontend\server-frontend.js --scriptoptions= --log "Aluminios Turnos Frontend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2026-02-24 12:43:46 - Started 21324
+2026-02-24 12:53:27 - Stopping aluminiosturnosfrontend.exe
+2026-02-24 12:53:27 - ProcessKill 21324
+2026-02-24 12:53:27 - Found child process: 21356 Name: conhost.exe
+2026-02-24 12:53:27 - Found child process: 15008 Name: node.exe
+2026-02-24 12:53:28 - Stopping process 21356
+2026-02-24 12:53:28 - Send SIGINT 21356
+2026-02-24 12:53:28 - SIGINT to 21356 failed - Killing as fallback
+2026-02-24 12:53:28 - Found child process: 16816 Name: cmd.exe
+2026-02-24 12:53:28 - Found child process: 14608 Name: conhost.exe
+2026-02-24 12:53:28 - Found child process: 20832 Name: node.exe
+2026-02-24 12:53:28 - Stopping process 14608
+2026-02-24 12:53:28 - Send SIGINT 14608
+2026-02-24 12:53:28 - SIGINT to 14608 failed - Killing as fallback
+2026-02-24 12:53:28 - Found child process: 796 Name: cmd.exe
+2026-02-24 12:53:29 - Found child process: 13012 Name: node.exe
+2026-02-24 12:53:29 - Stopping process 13012
+2026-02-24 12:53:29 - Send SIGINT 13012
+2026-02-24 12:53:29 - SIGINT to 13012 failed - Killing as fallback
+2026-02-24 12:53:29 - Stopping process 796
+2026-02-24 12:53:29 - Send SIGINT 796
+2026-02-24 12:53:29 - SIGINT to 796 failed - Killing as fallback
+2026-02-24 12:53:29 - Stopping process 20832
+2026-02-24 12:53:29 - Send SIGINT 20832
+2026-02-24 12:53:29 - SIGINT to 20832 failed - Killing as fallback
+2026-02-24 12:53:29 - Stopping process 16816
+2026-02-24 12:53:29 - Send SIGINT 16816
+2026-02-24 12:53:29 - SIGINT to 16816 failed - Killing as fallback
+2026-02-24 12:53:29 - Stopping process 15008
+2026-02-24 12:53:29 - Send SIGINT 15008
+2026-02-24 12:53:29 - SIGINT to 15008 failed - Killing as fallback
+2026-02-24 12:53:29 - Stopping process 21324
+2026-02-24 12:53:29 - Send SIGINT 21324
+2026-02-24 12:53:29 - SIGINT to 21324 failed - Killing as fallback
+2026-02-24 12:53:29 - Finished aluminiosturnosfrontend.exe
+2026-02-24 12:54:32 - Starting C:\Program Files\nodejs\node.exe  --harmony --max_old_space_size=2048 C:\AluminiosTurnos\frontend\node_modules\node-windows\lib\wrapper.js --file C:\AluminiosTurnos\frontend\server-frontend.js --scriptoptions= --log "Aluminios Turnos Frontend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2026-02-24 12:54:32 - Started 19288
+2026-02-24 12:57:24 - Stopping aluminiosturnosfrontend.exe
+2026-02-24 12:57:24 - ProcessKill 19288
+2026-02-24 12:57:24 - Found child process: 17636 Name: conhost.exe
+2026-02-24 12:57:24 - Found child process: 16932 Name: node.exe
+2026-02-24 12:57:24 - Stopping process 17636
+2026-02-24 12:57:24 - Send SIGINT 17636
+2026-02-24 12:57:24 - SIGINT to 17636 failed - Killing as fallback
+2026-02-24 12:57:24 - Found child process: 10008 Name: cmd.exe
+2026-02-24 12:57:25 - Found child process: 8160 Name: conhost.exe
+2026-02-24 12:57:25 - Found child process: 7252 Name: node.exe
+2026-02-24 12:57:25 - Stopping process 8160
+2026-02-24 12:57:25 - Send SIGINT 8160
+2026-02-24 12:57:25 - SIGINT to 8160 failed - Killing as fallback
+2026-02-24 12:57:25 - Found child process: 18800 Name: cmd.exe
+2026-02-24 12:57:25 - Found child process: 15724 Name: node.exe
+2026-02-24 12:57:25 - Stopping process 15724
+2026-02-24 12:57:25 - Send SIGINT 15724
+2026-02-24 12:57:25 - SIGINT to 15724 failed - Killing as fallback
+2026-02-24 12:57:25 - Stopping process 18800
+2026-02-24 12:57:25 - Send SIGINT 18800
+2026-02-24 12:57:25 - SIGINT to 18800 failed - Killing as fallback
+2026-02-24 12:57:25 - Stopping process 7252
+2026-02-24 12:57:25 - Send SIGINT 7252
+2026-02-24 12:57:25 - SIGINT to 7252 failed - Killing as fallback
+2026-02-24 12:57:25 - Stopping process 10008
+2026-02-24 12:57:26 - Send SIGINT 10008
+2026-02-24 12:57:26 - SIGINT to 10008 failed - Killing as fallback
+2026-02-24 12:57:26 - Stopping process 16932
+2026-02-24 12:57:26 - Send SIGINT 16932
+2026-02-24 12:57:26 - SIGINT to 16932 failed - Killing as fallback
+2026-02-24 12:57:26 - Stopping process 19288
+2026-02-24 12:57:26 - Send SIGINT 19288
+2026-02-24 12:57:26 - SIGINT to 19288 failed - Killing as fallback
+2026-02-24 12:57:26 - Finished aluminiosturnosfrontend.exe
+2026-02-24 13:02:41 - Starting C:\Program Files\nodejs\node.exe  --harmony --max_old_space_size=2048 C:\AluminiosTurnos\frontend\node_modules\node-windows\lib\wrapper.js --file C:\AluminiosTurnos\frontend\server-frontend.js --scriptoptions= --log "Aluminios Turnos Frontend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2026-02-24 13:02:41 - Started 12096
+2026-02-24 13:10:33 - Stopping aluminiosturnosfrontend.exe
+2026-02-24 13:10:33 - ProcessKill 12096
+2026-02-24 13:10:33 - Found child process: 7100 Name: conhost.exe
+2026-02-24 13:10:33 - Found child process: 20636 Name: node.exe
+2026-02-24 13:10:34 - Stopping process 7100
+2026-02-24 13:10:34 - Send SIGINT 7100
+2026-02-24 13:10:34 - SIGINT to 7100 failed - Killing as fallback
+2026-02-24 13:10:34 - Found child process: 20668 Name: cmd.exe
+2026-02-24 13:10:34 - Found child process: 19216 Name: conhost.exe
+2026-02-24 13:10:34 - Found child process: 18800 Name: node.exe
+2026-02-24 13:10:34 - Stopping process 19216
+2026-02-24 13:10:34 - Send SIGINT 19216
+2026-02-24 13:10:34 - SIGINT to 19216 failed - Killing as fallback
+2026-02-24 13:10:34 - Found child process: 15248 Name: cmd.exe
+2026-02-24 13:10:35 - Found child process: 11596 Name: node.exe
+2026-02-24 13:10:35 - Stopping process 11596
+2026-02-24 13:10:35 - Send SIGINT 11596
+2026-02-24 13:10:35 - SIGINT to 11596 failed - Killing as fallback
+2026-02-24 13:10:35 - Stopping process 15248
+2026-02-24 13:10:35 - Send SIGINT 15248
+2026-02-24 13:10:35 - SIGINT to 15248 failed - Killing as fallback
+2026-02-24 13:10:35 - Stopping process 18800
+2026-02-24 13:10:35 - Send SIGINT 18800
+2026-02-24 13:10:35 - SIGINT to 18800 failed - Killing as fallback
+2026-02-24 13:10:35 - Stopping process 20668
+2026-02-24 13:10:35 - Send SIGINT 20668
+2026-02-24 13:10:35 - SIGINT to 20668 failed - Killing as fallback
+2026-02-24 13:10:35 - Stopping process 20636
+2026-02-24 13:10:35 - Send SIGINT 20636
+2026-02-24 13:10:35 - SIGINT to 20636 failed - Killing as fallback
+2026-02-24 13:10:35 - Stop exception
+Message:Acceso denegado
+Stacktrace:   en System.Diagnostics.Process.Kill()
+   en winsw.WrapperService.StopProcess(Int32 pid)
+   en winsw.WrapperService.StopProcessAndChildren(Int32 pid)
+   en winsw.WrapperService.StopProcessAndChildren(Int32 pid)
+   en winsw.WrapperService.StopIt()
+   en winsw.WrapperService.OnStop()
+2026-02-24 13:11:24 - Starting C:\Program Files\nodejs\node.exe  --harmony --max_old_space_size=2048 C:\AluminiosTurnos\frontend\node_modules\node-windows\lib\wrapper.js --file C:\AluminiosTurnos\frontend\server-frontend.js --scriptoptions= --log "Aluminios Turnos Frontend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2026-02-24 13:11:24 - Started 17184
+2026-02-24 13:12:13 - Stopping aluminiosturnosfrontend.exe
+2026-02-24 13:12:13 - ProcessKill 17184
+2026-02-24 13:12:14 - Found child process: 16008 Name: conhost.exe
+2026-02-24 13:12:14 - Found child process: 17664 Name: node.exe
+2026-02-24 13:12:14 - Stopping process 16008
+2026-02-24 13:12:14 - Send SIGINT 16008
+2026-02-24 13:12:14 - SIGINT to 16008 failed - Killing as fallback
+2026-02-24 13:12:14 - Found child process: 20516 Name: cmd.exe
+2026-02-24 13:12:14 - Found child process: 14060 Name: conhost.exe
+2026-02-24 13:12:14 - Found child process: 13360 Name: node.exe
+2026-02-24 13:12:15 - Stopping process 14060
+2026-02-24 13:12:15 - Send SIGINT 14060
+2026-02-24 13:12:15 - SIGINT to 14060 failed - Killing as fallback
+2026-02-24 13:12:15 - Found child process: 1288 Name: cmd.exe
+2026-02-24 13:12:15 - Found child process: 3520 Name: node.exe
+2026-02-24 13:12:15 - Stopping process 3520
+2026-02-24 13:12:15 - Send SIGINT 3520
+2026-02-24 13:12:15 - SIGINT to 3520 failed - Killing as fallback
+2026-02-24 13:12:15 - Stopping process 1288
+2026-02-24 13:12:15 - Send SIGINT 1288
+2026-02-24 13:12:15 - SIGINT to 1288 failed - Killing as fallback
+2026-02-24 13:12:15 - Stopping process 13360
+2026-02-24 13:12:15 - Send SIGINT 13360
+2026-02-24 13:12:15 - SIGINT to 13360 failed - Killing as fallback
+2026-02-24 13:12:15 - Stopping process 20516
+2026-02-24 13:12:15 - Send SIGINT 20516
+2026-02-24 13:12:15 - SIGINT to 20516 failed - Killing as fallback
+2026-02-24 13:12:15 - Stopping process 17664
+2026-02-24 13:12:15 - Send SIGINT 17664
+2026-02-24 13:12:15 - SIGINT to 17664 failed - Killing as fallback
+2026-02-24 13:12:15 - Stopping process 17184
+2026-02-24 13:12:15 - Send SIGINT 17184
+2026-02-24 13:12:15 - SIGINT to 17184 failed - Killing as fallback
+2026-02-24 13:12:15 - Finished aluminiosturnosfrontend.exe
+2026-02-24 13:12:42 - Starting C:\Program Files\nodejs\node.exe  --harmony --max_old_space_size=2048 C:\AluminiosTurnos\frontend\node_modules\node-windows\lib\wrapper.js --file C:\AluminiosTurnos\frontend\server-frontend.js --scriptoptions= --log "Aluminios Turnos Frontend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2026-02-24 13:12:42 - Started 20912
+2026-02-24 15:45:20 - Stopping aluminiosturnosfrontend.exe
+2026-02-24 15:45:20 - ProcessKill 20912
+2026-02-24 15:45:20 - Found child process: 1160 Name: conhost.exe
+2026-02-24 15:45:20 - Found child process: 17440 Name: node.exe
+2026-02-24 15:45:20 - Stopping process 1160
+2026-02-24 15:45:20 - Send SIGINT 1160
+2026-02-24 15:45:20 - SIGINT to 1160 failed - Killing as fallback
+2026-02-24 15:45:20 - Found child process: 10504 Name: cmd.exe
+2026-02-24 15:45:21 - Found child process: 11020 Name: conhost.exe
+2026-02-24 15:45:21 - Found child process: 20500 Name: node.exe
+2026-02-24 15:45:21 - Stopping process 11020
+2026-02-24 15:45:21 - Send SIGINT 11020
+2026-02-24 15:45:21 - SIGINT to 11020 failed - Killing as fallback
+2026-02-24 15:45:21 - Found child process: 4172 Name: cmd.exe
+2026-02-24 15:45:21 - Found child process: 21040 Name: node.exe
+2026-02-24 15:45:21 - Stopping process 21040
+2026-02-24 15:45:21 - Send SIGINT 21040
+2026-02-24 15:45:21 - SIGINT to 21040 failed - Killing as fallback
+2026-02-24 15:45:21 - Stopping process 4172
+2026-02-24 15:45:21 - Send SIGINT 4172
+2026-02-24 15:45:21 - SIGINT to 4172 failed - Killing as fallback
+2026-02-24 15:45:21 - Stopping process 20500
+2026-02-24 15:45:21 - Send SIGINT 20500
+2026-02-24 15:45:21 - SIGINT to 20500 failed - Killing as fallback
+2026-02-24 15:45:21 - Stopping process 10504
+2026-02-24 15:45:21 - Send SIGINT 10504
+2026-02-24 15:45:21 - SIGINT to 10504 failed - Killing as fallback
+2026-02-24 15:45:21 - Stopping process 17440
+2026-02-24 15:45:21 - Send SIGINT 17440
+2026-02-24 15:45:21 - SIGINT to 17440 failed - Killing as fallback
+2026-02-24 15:45:21 - Stopping process 20912
+2026-02-24 15:45:21 - Send SIGINT 20912
+2026-02-24 15:45:21 - SIGINT to 20912 failed - Killing as fallback
+2026-02-24 15:45:22 - Finished aluminiosturnosfrontend.exe
+2026-02-24 15:46:06 - Starting C:\Program Files\nodejs\node.exe  --harmony --max_old_space_size=2048 C:\AluminiosTurnos\frontend\node_modules\node-windows\lib\wrapper.js --file C:\AluminiosTurnos\frontend\server-frontend.js --scriptoptions= --log "Aluminios Turnos Frontend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2026-02-24 15:46:06 - Started 17012
+2026-02-24 15:50:28 - Stopping aluminiosturnosfrontend.exe
+2026-02-24 15:50:28 - ProcessKill 17012
+2026-02-24 15:50:28 - Found child process: 3604 Name: conhost.exe
+2026-02-24 15:50:28 - Found child process: 19568 Name: node.exe
+2026-02-24 15:50:28 - Stopping process 3604
+2026-02-24 15:50:28 - Send SIGINT 3604
+2026-02-24 15:50:28 - SIGINT to 3604 failed - Killing as fallback
+2026-02-24 15:50:28 - Found child process: 12716 Name: cmd.exe
+2026-02-24 15:50:29 - Found child process: 20512 Name: conhost.exe
+2026-02-24 15:50:29 - Found child process: 9024 Name: node.exe
+2026-02-24 15:50:29 - Stopping process 20512
+2026-02-24 15:50:29 - Send SIGINT 20512
+2026-02-24 15:50:29 - SIGINT to 20512 failed - Killing as fallback
+2026-02-24 15:50:29 - Found child process: 1044 Name: cmd.exe
+2026-02-24 15:50:29 - Found child process: 21344 Name: node.exe
+2026-02-24 15:50:29 - Stopping process 21344
+2026-02-24 15:50:29 - Send SIGINT 21344
+2026-02-24 15:50:29 - SIGINT to 21344 failed - Killing as fallback
+2026-02-24 15:50:29 - Stopping process 1044
+2026-02-24 15:50:29 - Send SIGINT 1044
+2026-02-24 15:50:29 - SIGINT to 1044 failed - Killing as fallback
+2026-02-24 15:50:29 - Stopping process 9024
+2026-02-24 15:50:29 - Send SIGINT 9024
+2026-02-24 15:50:29 - SIGINT to 9024 failed - Killing as fallback
+2026-02-24 15:50:29 - Stopping process 12716
+2026-02-24 15:50:29 - Send SIGINT 12716
+2026-02-24 15:50:29 - SIGINT to 12716 failed - Killing as fallback
+2026-02-24 15:50:29 - Stopping process 19568
+2026-02-24 15:50:30 - Send SIGINT 19568
+2026-02-24 15:50:30 - SIGINT to 19568 failed - Killing as fallback
+2026-02-24 15:50:30 - Stopping process 17012
+2026-02-24 15:50:30 - Send SIGINT 17012
+2026-02-24 15:50:30 - SIGINT to 17012 failed - Killing as fallback
+2026-02-24 15:50:30 - Finished aluminiosturnosfrontend.exe
+2026-02-24 15:50:55 - Starting C:\Program Files\nodejs\node.exe  --harmony --max_old_space_size=2048 C:\AluminiosTurnos\frontend\node_modules\node-windows\lib\wrapper.js --file C:\AluminiosTurnos\frontend\server-frontend.js --scriptoptions= --log "Aluminios Turnos Frontend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2026-02-24 15:50:56 - Started 16156
+2026-02-24 15:57:21 - Stopping aluminiosturnosfrontend.exe
+2026-02-24 15:57:21 - ProcessKill 16156
+2026-02-24 15:57:21 - Found child process: 14124 Name: conhost.exe
+2026-02-24 15:57:21 - Found child process: 20856 Name: node.exe
+2026-02-24 15:57:22 - Stopping process 14124
+2026-02-24 15:57:22 - Send SIGINT 14124
+2026-02-24 15:57:22 - SIGINT to 14124 failed - Killing as fallback
+2026-02-24 15:57:22 - Found child process: 20816 Name: cmd.exe
+2026-02-24 15:57:22 - Found child process: 6148 Name: conhost.exe
+2026-02-24 15:57:22 - Found child process: 19288 Name: node.exe
+2026-02-24 15:57:22 - Stopping process 6148
+2026-02-24 15:57:22 - Send SIGINT 6148
+2026-02-24 15:57:22 - SIGINT to 6148 failed - Killing as fallback
+2026-02-24 15:57:22 - Found child process: 9856 Name: cmd.exe
+2026-02-24 15:57:23 - Found child process: 7836 Name: node.exe
+2026-02-24 15:57:23 - Stopping process 7836
+2026-02-24 15:57:23 - Send SIGINT 7836
+2026-02-24 15:57:23 - SIGINT to 7836 failed - Killing as fallback
+2026-02-24 15:57:23 - Stopping process 9856
+2026-02-24 15:57:23 - Send SIGINT 9856
+2026-02-24 15:57:23 - SIGINT to 9856 failed - Killing as fallback
+2026-02-24 15:57:23 - Stopping process 19288
+2026-02-24 15:57:23 - Send SIGINT 19288
+2026-02-24 15:57:23 - SIGINT to 19288 failed - Killing as fallback
+2026-02-24 15:57:23 - Stopping process 20816
+2026-02-24 15:57:23 - Send SIGINT 20816
+2026-02-24 15:57:23 - SIGINT to 20816 failed - Killing as fallback
+2026-02-24 15:57:23 - Stopping process 20856
+2026-02-24 15:57:23 - Send SIGINT 20856
+2026-02-24 15:57:23 - SIGINT to 20856 failed - Killing as fallback
+2026-02-24 15:57:23 - Stop exception
+Message:Acceso denegado
+Stacktrace:   en System.Diagnostics.Process.Kill()
+   en winsw.WrapperService.StopProcess(Int32 pid)
+   en winsw.WrapperService.StopProcessAndChildren(Int32 pid)
+   en winsw.WrapperService.StopProcessAndChildren(Int32 pid)
+   en winsw.WrapperService.StopIt()
+   en winsw.WrapperService.OnStop()
+2026-02-24 15:58:27 - Starting C:\Program Files\nodejs\node.exe  --harmony --max_old_space_size=2048 C:\AluminiosTurnos\frontend\node_modules\node-windows\lib\wrapper.js --file C:\AluminiosTurnos\frontend\server-frontend.js --scriptoptions= --log "Aluminios Turnos Frontend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2026-02-24 15:58:27 - Started 4684
+2026-02-24 16:02:20 - Stopping aluminiosturnosfrontend.exe
+2026-02-24 16:02:20 - ProcessKill 4684
+2026-02-24 16:02:20 - Found child process: 16208 Name: conhost.exe
+2026-02-24 16:02:20 - Found child process: 21232 Name: node.exe
+2026-02-24 16:02:21 - Stopping process 16208
+2026-02-24 16:02:21 - Send SIGINT 16208
+2026-02-24 16:02:21 - SIGINT to 16208 failed - Killing as fallback
+2026-02-24 16:02:21 - Found child process: 19976 Name: cmd.exe
+2026-02-24 16:02:21 - Found child process: 11668 Name: conhost.exe
+2026-02-24 16:02:21 - Found child process: 20592 Name: node.exe
+2026-02-24 16:02:21 - Stopping process 11668
+2026-02-24 16:02:21 - Send SIGINT 11668
+2026-02-24 16:02:21 - SIGINT to 11668 failed - Killing as fallback
+2026-02-24 16:02:21 - Found child process: 19024 Name: cmd.exe
+2026-02-24 16:02:22 - Found child process: 13980 Name: node.exe
+2026-02-24 16:02:22 - Stopping process 13980
+2026-02-24 16:02:22 - Send SIGINT 13980
+2026-02-24 16:02:22 - SIGINT to 13980 failed - Killing as fallback
+2026-02-24 16:02:22 - Stopping process 19024
+2026-02-24 16:02:22 - Send SIGINT 19024
+2026-02-24 16:02:22 - SIGINT to 19024 failed - Killing as fallback
+2026-02-24 16:02:22 - Stopping process 20592
+2026-02-24 16:02:22 - Send SIGINT 20592
+2026-02-24 16:02:22 - SIGINT to 20592 failed - Killing as fallback
+2026-02-24 16:02:22 - Stopping process 19976
+2026-02-24 16:02:22 - Send SIGINT 19976
+2026-02-24 16:02:22 - SIGINT to 19976 failed - Killing as fallback
+2026-02-24 16:02:22 - Stopping process 21232
+2026-02-24 16:02:22 - Send SIGINT 21232
+2026-02-24 16:02:22 - SIGINT to 21232 failed - Killing as fallback
+2026-02-24 16:02:22 - Stopping process 4684
+2026-02-24 16:02:22 - Send SIGINT 4684
+2026-02-24 16:02:22 - SIGINT to 4684 failed - Killing as fallback
+2026-02-24 16:02:22 - Finished aluminiosturnosfrontend.exe
+2026-02-24 16:03:27 - Starting C:\Program Files\nodejs\node.exe  --harmony --max_old_space_size=2048 C:\AluminiosTurnos\frontend\node_modules\node-windows\lib\wrapper.js --file C:\AluminiosTurnos\frontend\server-frontend.js --scriptoptions= --log "Aluminios Turnos Frontend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2026-02-24 16:03:27 - Started 2108
+2026-02-24 16:09:07 - Stopping aluminiosturnosfrontend.exe
+2026-02-24 16:09:07 - ProcessKill 2108
+2026-02-24 16:09:07 - Found child process: 19124 Name: conhost.exe
+2026-02-24 16:09:07 - Found child process: 12096 Name: node.exe
+2026-02-24 16:09:08 - Stopping process 19124
+2026-02-24 16:09:08 - Send SIGINT 19124
+2026-02-24 16:09:08 - SIGINT to 19124 failed - Killing as fallback
+2026-02-24 16:09:08 - Found child process: 11036 Name: cmd.exe
+2026-02-24 16:09:08 - Found child process: 20488 Name: conhost.exe
+2026-02-24 16:09:08 - Found child process: 20704 Name: node.exe
+2026-02-24 16:09:08 - Stopping process 20488
+2026-02-24 16:09:08 - Send SIGINT 20488
+2026-02-24 16:09:08 - SIGINT to 20488 failed - Killing as fallback
+2026-02-24 16:09:09 - Found child process: 8424 Name: cmd.exe
+2026-02-24 16:09:09 - Found child process: 14980 Name: node.exe
+2026-02-24 16:09:09 - Stopping process 14980
+2026-02-24 16:09:09 - Send SIGINT 14980
+2026-02-24 16:09:09 - SIGINT to 14980 failed - Killing as fallback
+2026-02-24 16:09:09 - Stopping process 8424
+2026-02-24 16:09:09 - Send SIGINT 8424
+2026-02-24 16:09:09 - SIGINT to 8424 failed - Killing as fallback
+2026-02-24 16:09:09 - Stopping process 20704
+2026-02-24 16:09:09 - Send SIGINT 20704
+2026-02-24 16:09:09 - SIGINT to 20704 failed - Killing as fallback
+2026-02-24 16:09:09 - Stopping process 11036
+2026-02-24 16:09:09 - Send SIGINT 11036
+2026-02-24 16:09:09 - SIGINT to 11036 failed - Killing as fallback
+2026-02-24 16:09:09 - Stopping process 12096
+2026-02-24 16:09:09 - Send SIGINT 12096
+2026-02-24 16:09:09 - SIGINT to 12096 failed - Killing as fallback
+2026-02-24 16:09:09 - Stop exception
+Message:Acceso denegado
+Stacktrace:   en System.Diagnostics.Process.Kill()
+   en winsw.WrapperService.StopProcess(Int32 pid)
+   en winsw.WrapperService.StopProcessAndChildren(Int32 pid)
+   en winsw.WrapperService.StopProcessAndChildren(Int32 pid)
+   en winsw.WrapperService.StopIt()
+   en winsw.WrapperService.OnStop()
+2026-02-24 16:09:38 - Starting C:\Program Files\nodejs\node.exe  --harmony --max_old_space_size=2048 C:\AluminiosTurnos\frontend\node_modules\node-windows\lib\wrapper.js --file C:\AluminiosTurnos\frontend\server-frontend.js --scriptoptions= --log "Aluminios Turnos Frontend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2026-02-24 16:09:38 - Started 18532
+2026-02-24 16:11:31 - Starting C:\Program Files\nodejs\node.exe  --harmony --max_old_space_size=2048 C:\AluminiosTurnos\frontend\node_modules\node-windows\lib\wrapper.js --file C:\AluminiosTurnos\frontend\server-frontend.js --scriptoptions= --log "Aluminios Turnos Frontend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2026-02-24 16:11:31 - Started 11956
+2026-02-24 16:14:27 - Stopping aluminiosturnosfrontend.exe
+2026-02-24 16:14:27 - ProcessKill 11956
+2026-02-24 16:14:27 - Found child process: 9448 Name: conhost.exe
+2026-02-24 16:14:27 - Found child process: 10528 Name: node.exe
+2026-02-24 16:14:28 - Stopping process 9448
+2026-02-24 16:14:28 - Send SIGINT 9448
+2026-02-24 16:14:28 - SIGINT to 9448 failed - Killing as fallback
+2026-02-24 16:14:28 - Found child process: 21284 Name: cmd.exe
+2026-02-24 16:14:28 - Found child process: 17416 Name: conhost.exe
+2026-02-24 16:14:28 - Found child process: 14400 Name: node.exe
+2026-02-24 16:14:28 - Stopping process 17416
+2026-02-24 16:14:28 - Send SIGINT 17416
+2026-02-24 16:14:28 - SIGINT to 17416 failed - Killing as fallback
+2026-02-24 16:14:28 - Found child process: 21344 Name: cmd.exe
+2026-02-24 16:14:28 - Found child process: 18152 Name: node.exe
+2026-02-24 16:14:29 - Stopping process 18152
+2026-02-24 16:14:29 - Send SIGINT 18152
+2026-02-24 16:14:29 - SIGINT to 18152 failed - Killing as fallback
+2026-02-24 16:14:29 - Stopping process 21344
+2026-02-24 16:14:29 - Send SIGINT 21344
+2026-02-24 16:14:29 - SIGINT to 21344 failed - Killing as fallback
+2026-02-24 16:14:29 - Stopping process 14400
+2026-02-24 16:14:29 - Send SIGINT 14400
+2026-02-24 16:14:29 - SIGINT to 14400 failed - Killing as fallback
+2026-02-24 16:14:29 - Stopping process 21284
+2026-02-24 16:14:29 - Send SIGINT 21284
+2026-02-24 16:14:29 - SIGINT to 21284 failed - Killing as fallback
+2026-02-24 16:14:29 - Stopping process 10528
+2026-02-24 16:14:29 - Send SIGINT 10528
+2026-02-24 16:14:29 - SIGINT to 10528 failed - Killing as fallback
+2026-02-24 16:14:29 - Stopping process 11956
+2026-02-24 16:14:29 - Send SIGINT 11956
+2026-02-24 16:14:29 - SIGINT to 11956 failed - Killing as fallback
+2026-02-24 16:14:29 - Finished aluminiosturnosfrontend.exe
+2026-02-24 16:15:06 - Starting C:\Program Files\nodejs\node.exe  --harmony --max_old_space_size=2048 C:\AluminiosTurnos\frontend\node_modules\node-windows\lib\wrapper.js --file C:\AluminiosTurnos\frontend\server-frontend.js --scriptoptions= --log "Aluminios Turnos Frontend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2026-02-24 16:15:06 - Started 4892
+2026-02-24 16:20:18 - Stopping aluminiosturnosfrontend.exe
+2026-02-24 16:20:18 - ProcessKill 4892
+2026-02-24 16:20:18 - Found child process: 2688 Name: conhost.exe
+2026-02-24 16:20:18 - Found child process: 5680 Name: node.exe
+2026-02-24 16:20:18 - Stopping process 2688
+2026-02-24 16:20:18 - Send SIGINT 2688
+2026-02-24 16:20:18 - SIGINT to 2688 failed - Killing as fallback
+2026-02-24 16:20:19 - Found child process: 12220 Name: cmd.exe
+2026-02-24 16:20:19 - Found child process: 17080 Name: conhost.exe
+2026-02-24 16:20:19 - Found child process: 7656 Name: node.exe
+2026-02-24 16:20:19 - Stopping process 17080
+2026-02-24 16:20:19 - Send SIGINT 17080
+2026-02-24 16:20:19 - SIGINT to 17080 failed - Killing as fallback
+2026-02-24 16:20:19 - Found child process: 13400 Name: cmd.exe
+2026-02-24 16:20:19 - Found child process: 21264 Name: node.exe
+2026-02-24 16:20:20 - Stopping process 21264
+2026-02-24 16:20:20 - Send SIGINT 21264
+2026-02-24 16:20:20 - SIGINT to 21264 failed - Killing as fallback
+2026-02-24 16:20:20 - Stopping process 13400
+2026-02-24 16:20:20 - Send SIGINT 13400
+2026-02-24 16:20:20 - SIGINT to 13400 failed - Killing as fallback
+2026-02-24 16:20:20 - Stopping process 7656
+2026-02-24 16:20:20 - Send SIGINT 7656
+2026-02-24 16:20:20 - SIGINT to 7656 failed - Killing as fallback
+2026-02-24 16:20:20 - Stopping process 12220
+2026-02-24 16:20:20 - Send SIGINT 12220
+2026-02-24 16:20:20 - SIGINT to 12220 failed - Killing as fallback
+2026-02-24 16:20:20 - Stopping process 5680
+2026-02-24 16:20:20 - Send SIGINT 5680
+2026-02-24 16:20:20 - SIGINT to 5680 failed - Killing as fallback
+2026-02-24 16:20:20 - Stopping process 4892
+2026-02-24 16:20:20 - Send SIGINT 4892
+2026-02-24 16:20:20 - SIGINT to 4892 failed - Killing as fallback
+2026-02-24 16:20:20 - Finished aluminiosturnosfrontend.exe
+2026-02-24 16:22:12 - Starting C:\Program Files\nodejs\node.exe  --harmony --max_old_space_size=2048 C:\AluminiosTurnos\frontend\node_modules\node-windows\lib\wrapper.js --file C:\AluminiosTurnos\frontend\server-frontend.js --scriptoptions= --log "Aluminios Turnos Frontend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2026-02-24 16:22:12 - Started 18152
+2026-02-25 08:02:08 - Stopping aluminiosturnosfrontend.exe
+2026-02-25 08:02:08 - ProcessKill 18152
+2026-02-25 08:02:09 - Found child process: 20204 Name: conhost.exe
+2026-02-25 08:02:09 - Found child process: 8076 Name: node.exe
+2026-02-25 08:02:09 - Stopping process 20204
+2026-02-25 08:02:09 - Send SIGINT 20204
+2026-02-25 08:02:09 - SIGINT to 20204 failed - Killing as fallback
+2026-02-25 08:02:09 - Found child process: 11116 Name: cmd.exe
+2026-02-25 08:02:09 - Found child process: 18576 Name: conhost.exe
+2026-02-25 08:02:09 - Found child process: 14300 Name: node.exe
+2026-02-25 08:02:09 - Stopping process 18576
+2026-02-25 08:02:09 - Send SIGINT 18576
+2026-02-25 08:02:09 - SIGINT to 18576 failed - Killing as fallback
+2026-02-25 08:02:10 - Found child process: 17944 Name: cmd.exe
+2026-02-25 08:02:10 - Found child process: 5300 Name: node.exe
+2026-02-25 08:02:10 - Stopping process 5300
+2026-02-25 08:02:10 - Send SIGINT 5300
+2026-02-25 08:02:10 - SIGINT to 5300 failed - Killing as fallback
+2026-02-25 08:02:10 - Stopping process 17944
+2026-02-25 08:02:10 - Send SIGINT 17944
+2026-02-25 08:02:10 - SIGINT to 17944 failed - Killing as fallback
+2026-02-25 08:02:10 - Stopping process 14300
+2026-02-25 08:02:10 - Send SIGINT 14300
+2026-02-25 08:02:10 - SIGINT to 14300 failed - Killing as fallback
+2026-02-25 08:02:10 - Stopping process 11116
+2026-02-25 08:02:10 - Send SIGINT 11116
+2026-02-25 08:02:10 - SIGINT to 11116 failed - Killing as fallback
+2026-02-25 08:02:10 - Stopping process 8076
+2026-02-25 08:02:10 - Send SIGINT 8076
+2026-02-25 08:02:10 - SIGINT to 8076 failed - Killing as fallback
+2026-02-25 08:02:10 - Stop exception
+Message:Acceso denegado
+Stacktrace:   en System.Diagnostics.Process.Kill()
+   en winsw.WrapperService.StopProcess(Int32 pid)
+   en winsw.WrapperService.StopProcessAndChildren(Int32 pid)
+   en winsw.WrapperService.StopProcessAndChildren(Int32 pid)
+   en winsw.WrapperService.StopIt()
+   en winsw.WrapperService.OnStop()
+2026-02-25 08:03:14 - Starting C:\Program Files\nodejs\node.exe  --harmony --max_old_space_size=2048 C:\AluminiosTurnos\frontend\node_modules\node-windows\lib\wrapper.js --file C:\AluminiosTurnos\frontend\server-frontend.js --scriptoptions= --log "Aluminios Turnos Frontend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2026-02-25 08:03:14 - Started 17200
+2026-02-25 08:03:53 - Stopping aluminiosturnosfrontend.exe
+2026-02-25 08:03:53 - ProcessKill 17200
+2026-02-25 08:03:53 - Found child process: 2700 Name: conhost.exe
+2026-02-25 08:03:53 - Found child process: 11212 Name: node.exe
+2026-02-25 08:03:54 - Stopping process 2700
+2026-02-25 08:03:54 - Send SIGINT 2700
+2026-02-25 08:03:54 - SIGINT to 2700 failed - Killing as fallback
+2026-02-25 08:03:54 - Found child process: 16580 Name: cmd.exe
+2026-02-25 08:03:54 - Found child process: 13060 Name: conhost.exe
+2026-02-25 08:03:54 - Found child process: 21112 Name: node.exe
+2026-02-25 08:03:54 - Stopping process 13060
+2026-02-25 08:03:54 - Send SIGINT 13060
+2026-02-25 08:03:54 - SIGINT to 13060 failed - Killing as fallback
+2026-02-25 08:03:54 - Found child process: 10344 Name: cmd.exe
+2026-02-25 08:03:55 - Found child process: 9292 Name: node.exe
+2026-02-25 08:03:55 - Stopping process 9292
+2026-02-25 08:03:55 - Send SIGINT 9292
+2026-02-25 08:03:55 - SIGINT to 9292 failed - Killing as fallback
+2026-02-25 08:03:55 - Stopping process 10344
+2026-02-25 08:03:55 - Send SIGINT 10344
+2026-02-25 08:03:55 - SIGINT to 10344 failed - Killing as fallback
+2026-02-25 08:03:55 - Stopping process 21112
+2026-02-25 08:03:55 - Send SIGINT 21112
+2026-02-25 08:03:55 - SIGINT to 21112 failed - Killing as fallback
+2026-02-25 08:03:55 - Stopping process 16580
+2026-02-25 08:03:55 - Send SIGINT 16580
+2026-02-25 08:03:55 - SIGINT to 16580 failed - Killing as fallback
+2026-02-25 08:03:55 - Stopping process 11212
+2026-02-25 08:03:55 - Send SIGINT 11212
+2026-02-25 08:03:55 - SIGINT to 11212 failed - Killing as fallback
+2026-02-25 08:03:55 - Stop exception
+Message:Acceso denegado
+Stacktrace:   en System.Diagnostics.Process.Kill()
+   en winsw.WrapperService.StopProcess(Int32 pid)
+   en winsw.WrapperService.StopProcessAndChildren(Int32 pid)
+   en winsw.WrapperService.StopProcessAndChildren(Int32 pid)
+   en winsw.WrapperService.StopIt()
+   en winsw.WrapperService.OnStop()
+2026-02-25 08:04:34 - Starting C:\Program Files\nodejs\node.exe  --harmony --max_old_space_size=2048 C:\AluminiosTurnos\frontend\node_modules\node-windows\lib\wrapper.js --file C:\AluminiosTurnos\frontend\server-frontend.js --scriptoptions= --log "Aluminios Turnos Frontend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2026-02-25 08:04:34 - Started 12480
+2026-02-25 08:08:27 - Stopping aluminiosturnosfrontend.exe
+2026-02-25 08:08:27 - ProcessKill 12480
+2026-02-25 08:08:28 - Found child process: 18960 Name: conhost.exe
+2026-02-25 08:08:28 - Found child process: 20996 Name: node.exe
+2026-02-25 08:08:28 - Stopping process 18960
+2026-02-25 08:08:28 - Send SIGINT 18960
+2026-02-25 08:08:28 - SIGINT to 18960 failed - Killing as fallback
+2026-02-25 08:08:28 - Found child process: 18612 Name: cmd.exe
+2026-02-25 08:08:28 - Found child process: 17312 Name: conhost.exe
+2026-02-25 08:08:28 - Found child process: 19108 Name: node.exe
+2026-02-25 08:08:28 - Stopping process 17312
+2026-02-25 08:08:28 - Send SIGINT 17312
+2026-02-25 08:08:28 - SIGINT to 17312 failed - Killing as fallback
+2026-02-25 08:08:29 - Found child process: 13336 Name: cmd.exe
+2026-02-25 08:08:29 - Found child process: 12664 Name: node.exe
+2026-02-25 08:08:29 - Stopping process 12664
+2026-02-25 08:08:29 - Send SIGINT 12664
+2026-02-25 08:08:29 - SIGINT to 12664 failed - Killing as fallback
+2026-02-25 08:08:29 - Stopping process 13336
+2026-02-25 08:08:29 - Send SIGINT 13336
+2026-02-25 08:08:29 - SIGINT to 13336 failed - Killing as fallback
+2026-02-25 08:08:29 - Stopping process 19108
+2026-02-25 08:08:29 - Send SIGINT 19108
+2026-02-25 08:08:29 - SIGINT to 19108 failed - Killing as fallback
+2026-02-25 08:08:29 - Stopping process 18612
+2026-02-25 08:08:29 - Send SIGINT 18612
+2026-02-25 08:08:29 - SIGINT to 18612 failed - Killing as fallback
+2026-02-25 08:08:29 - Stopping process 20996
+2026-02-25 08:08:29 - Send SIGINT 20996
+2026-02-25 08:08:29 - SIGINT to 20996 failed - Killing as fallback
+2026-02-25 08:08:29 - Stop exception
+Message:Acceso denegado
+Stacktrace:   en System.Diagnostics.Process.Kill()
+   en winsw.WrapperService.StopProcess(Int32 pid)
+   en winsw.WrapperService.StopProcessAndChildren(Int32 pid)
+   en winsw.WrapperService.StopProcessAndChildren(Int32 pid)
+   en winsw.WrapperService.StopIt()
+   en winsw.WrapperService.OnStop()
+2026-02-25 08:09:00 - Starting C:\Program Files\nodejs\node.exe  --harmony --max_old_space_size=2048 C:\AluminiosTurnos\frontend\node_modules\node-windows\lib\wrapper.js --file C:\AluminiosTurnos\frontend\server-frontend.js --scriptoptions= --log "Aluminios Turnos Frontend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2026-02-25 08:09:00 - Started 1396
+2026-02-25 09:19:03 - Stopping aluminiosturnosfrontend.exe
+2026-02-25 09:19:03 - ProcessKill 1396
+2026-02-25 09:19:04 - Found child process: 19520 Name: conhost.exe
+2026-02-25 09:19:04 - Found child process: 4692 Name: node.exe
+2026-02-25 09:19:04 - Stopping process 19520
+2026-02-25 09:19:04 - Send SIGINT 19520
+2026-02-25 09:19:04 - SIGINT to 19520 failed - Killing as fallback
+2026-02-25 09:19:04 - Found child process: 5180 Name: cmd.exe
+2026-02-25 09:19:04 - Found child process: 18736 Name: conhost.exe
+2026-02-25 09:19:04 - Found child process: 840 Name: node.exe
+2026-02-25 09:19:05 - Stopping process 18736
+2026-02-25 09:19:05 - Send SIGINT 18736
+2026-02-25 09:19:05 - SIGINT to 18736 failed - Killing as fallback
+2026-02-25 09:19:05 - Found child process: 17000 Name: cmd.exe
+2026-02-25 09:19:05 - Found child process: 19560 Name: node.exe
+2026-02-25 09:19:05 - Stopping process 19560
+2026-02-25 09:19:05 - Send SIGINT 19560
+2026-02-25 09:19:05 - SIGINT to 19560 failed - Killing as fallback
+2026-02-25 09:19:05 - Stopping process 17000
+2026-02-25 09:19:05 - Send SIGINT 17000
+2026-02-25 09:19:05 - SIGINT to 17000 failed - Killing as fallback
+2026-02-25 09:19:05 - Stopping process 840
+2026-02-25 09:19:05 - Send SIGINT 840
+2026-02-25 09:19:05 - SIGINT to 840 failed - Killing as fallback
+2026-02-25 09:19:05 - Stopping process 5180
+2026-02-25 09:19:05 - Send SIGINT 5180
+2026-02-25 09:19:05 - SIGINT to 5180 failed - Killing as fallback
+2026-02-25 09:19:05 - Stopping process 4692
+2026-02-25 09:19:05 - Send SIGINT 4692
+2026-02-25 09:19:05 - SIGINT to 4692 failed - Killing as fallback
+2026-02-25 09:19:05 - Stop exception
+Message:Acceso denegado
+Stacktrace:   en System.Diagnostics.Process.Kill()
+   en winsw.WrapperService.StopProcess(Int32 pid)
+   en winsw.WrapperService.StopProcessAndChildren(Int32 pid)
+   en winsw.WrapperService.StopProcessAndChildren(Int32 pid)
+   en winsw.WrapperService.StopIt()
+   en winsw.WrapperService.OnStop()
+2026-02-25 09:21:09 - Starting C:\Program Files\nodejs\node.exe  --harmony --max_old_space_size=2048 C:\AluminiosTurnos\frontend\node_modules\node-windows\lib\wrapper.js --file C:\AluminiosTurnos\frontend\server-frontend.js --scriptoptions= --log "Aluminios Turnos Frontend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2026-02-25 09:21:09 - Started 18296
+2026-02-25 09:24:27 - Stopping aluminiosturnosfrontend.exe
+2026-02-25 09:24:27 - ProcessKill 18296
+2026-02-25 09:24:27 - Found child process: 1848 Name: conhost.exe
+2026-02-25 09:24:27 - Found child process: 11388 Name: node.exe
+2026-02-25 09:24:27 - Stopping process 1848
+2026-02-25 09:24:27 - Send SIGINT 1848
+2026-02-25 09:24:27 - SIGINT to 1848 failed - Killing as fallback
+2026-02-25 09:24:28 - Found child process: 19284 Name: cmd.exe
+2026-02-25 09:24:28 - Found child process: 7120 Name: conhost.exe
+2026-02-25 09:24:28 - Found child process: 16600 Name: node.exe
+2026-02-25 09:24:28 - Stopping process 7120
+2026-02-25 09:24:28 - Send SIGINT 7120
+2026-02-25 09:24:28 - SIGINT to 7120 failed - Killing as fallback
+2026-02-25 09:24:28 - Found child process: 7208 Name: cmd.exe
+2026-02-25 09:24:28 - Found child process: 8944 Name: node.exe
+2026-02-25 09:24:29 - Stopping process 8944
+2026-02-25 09:24:29 - Send SIGINT 8944
+2026-02-25 09:24:29 - SIGINT to 8944 failed - Killing as fallback
+2026-02-25 09:24:29 - Stopping process 7208
+2026-02-25 09:24:29 - Send SIGINT 7208
+2026-02-25 09:24:29 - SIGINT to 7208 failed - Killing as fallback
+2026-02-25 09:24:29 - Stopping process 16600
+2026-02-25 09:24:29 - Send SIGINT 16600
+2026-02-25 09:24:29 - SIGINT to 16600 failed - Killing as fallback
+2026-02-25 09:24:29 - Stopping process 19284
+2026-02-25 09:24:29 - Send SIGINT 19284
+2026-02-25 09:24:29 - SIGINT to 19284 failed - Killing as fallback
+2026-02-25 09:24:29 - Stopping process 11388
+2026-02-25 09:24:29 - Send SIGINT 11388
+2026-02-25 09:24:29 - SIGINT to 11388 failed - Killing as fallback
+2026-02-25 09:24:29 - Stop exception
+Message:Acceso denegado
+Stacktrace:   en System.Diagnostics.Process.Kill()
+   en winsw.WrapperService.StopProcess(Int32 pid)
+   en winsw.WrapperService.StopProcessAndChildren(Int32 pid)
+   en winsw.WrapperService.StopProcessAndChildren(Int32 pid)
+   en winsw.WrapperService.StopIt()
+   en winsw.WrapperService.OnStop()
+2026-02-25 09:25:04 - Starting C:\Program Files\nodejs\node.exe  --harmony --max_old_space_size=2048 C:\AluminiosTurnos\frontend\node_modules\node-windows\lib\wrapper.js --file C:\AluminiosTurnos\frontend\server-frontend.js --scriptoptions= --log "Aluminios Turnos Frontend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2026-02-25 09:25:04 - Started 18492
+2026-02-25 09:29:21 - Stopping aluminiosturnosfrontend.exe
+2026-02-25 09:29:21 - ProcessKill 18492
+2026-02-25 09:29:21 - Found child process: 18008 Name: conhost.exe
+2026-02-25 09:29:21 - Found child process: 17564 Name: node.exe
+2026-02-25 09:29:21 - Stopping process 18008
+2026-02-25 09:29:22 - Send SIGINT 18008
+2026-02-25 09:29:22 - SIGINT to 18008 failed - Killing as fallback
+2026-02-25 09:29:22 - Found child process: 14400 Name: cmd.exe
+2026-02-25 09:29:22 - Found child process: 5768 Name: conhost.exe
+2026-02-25 09:29:22 - Found child process: 15640 Name: node.exe
+2026-02-25 09:29:22 - Stopping process 5768
+2026-02-25 09:29:22 - Send SIGINT 5768
+2026-02-25 09:29:22 - SIGINT to 5768 failed - Killing as fallback
+2026-02-25 09:29:22 - Found child process: 13112 Name: cmd.exe
+2026-02-25 09:29:23 - Found child process: 14364 Name: node.exe
+2026-02-25 09:29:23 - Stopping process 14364
+2026-02-25 09:29:23 - Send SIGINT 14364
+2026-02-25 09:29:23 - SIGINT to 14364 failed - Killing as fallback
+2026-02-25 09:29:23 - Stopping process 13112
+2026-02-25 09:29:23 - Send SIGINT 13112
+2026-02-25 09:29:23 - SIGINT to 13112 failed - Killing as fallback
+2026-02-25 09:29:23 - Stop exception
+Message:Acceso denegado
+Stacktrace:   en System.Diagnostics.Process.Kill()
+   en winsw.WrapperService.StopProcess(Int32 pid)
+   en winsw.WrapperService.StopProcessAndChildren(Int32 pid)
+   en winsw.WrapperService.StopProcessAndChildren(Int32 pid)
+   en winsw.WrapperService.StopProcessAndChildren(Int32 pid)
+   en winsw.WrapperService.StopProcessAndChildren(Int32 pid)
+   en winsw.WrapperService.StopProcessAndChildren(Int32 pid)
+   en winsw.WrapperService.StopIt()
+   en winsw.WrapperService.OnStop()
+2026-02-25 09:34:07 - Starting C:\Program Files\nodejs\node.exe  --harmony --max_old_space_size=2048 C:\AluminiosTurnos\frontend\node_modules\node-windows\lib\wrapper.js --file C:\AluminiosTurnos\frontend\server-frontend.js --scriptoptions= --log "Aluminios Turnos Frontend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2026-02-25 09:34:07 - Started 13232
+2026-02-25 09:46:01 - Stopping aluminiosturnosfrontend.exe
+2026-02-25 09:46:01 - ProcessKill 13232
+2026-02-25 09:46:02 - Found child process: 14536 Name: conhost.exe
+2026-02-25 09:46:02 - Found child process: 21000 Name: node.exe
+2026-02-25 09:46:02 - Stopping process 14536
+2026-02-25 09:46:02 - Send SIGINT 14536
+2026-02-25 09:46:02 - SIGINT to 14536 failed - Killing as fallback
+2026-02-25 09:46:02 - Found child process: 19936 Name: cmd.exe
+2026-02-25 09:46:02 - Found child process: 11688 Name: conhost.exe
+2026-02-25 09:46:02 - Found child process: 8668 Name: node.exe
+2026-02-25 09:46:02 - Stopping process 11688
+2026-02-25 09:46:02 - Send SIGINT 11688
+2026-02-25 09:46:02 - SIGINT to 11688 failed - Killing as fallback
+2026-02-25 09:46:03 - Found child process: 10292 Name: cmd.exe
+2026-02-25 09:46:03 - Found child process: 7536 Name: node.exe
+2026-02-25 09:46:03 - Stopping process 7536
+2026-02-25 09:46:03 - Send SIGINT 7536
+2026-02-25 09:46:03 - SIGINT to 7536 failed - Killing as fallback
+2026-02-25 09:46:03 - Stopping process 10292
+2026-02-25 09:46:03 - Send SIGINT 10292
+2026-02-25 09:46:03 - SIGINT to 10292 failed - Killing as fallback
+2026-02-25 09:46:03 - Stopping process 8668
+2026-02-25 09:46:03 - Send SIGINT 8668
+2026-02-25 09:46:03 - SIGINT to 8668 failed - Killing as fallback
+2026-02-25 09:46:03 - Stopping process 19936
+2026-02-25 09:46:03 - Send SIGINT 19936
+2026-02-25 09:46:03 - SIGINT to 19936 failed - Killing as fallback
+2026-02-25 09:46:03 - Stopping process 21000
+2026-02-25 09:46:03 - Send SIGINT 21000
+2026-02-25 09:46:03 - SIGINT to 21000 failed - Killing as fallback
+2026-02-25 09:46:03 - Stop exception
+Message:Acceso denegado
+Stacktrace:   en System.Diagnostics.Process.Kill()
+   en winsw.WrapperService.StopProcess(Int32 pid)
+   en winsw.WrapperService.StopProcessAndChildren(Int32 pid)
+   en winsw.WrapperService.StopProcessAndChildren(Int32 pid)
+   en winsw.WrapperService.StopIt()
+   en winsw.WrapperService.OnStop()
+2026-02-25 10:01:12 - Starting C:\Program Files\nodejs\node.exe  --harmony --max_old_space_size=2048 C:\AluminiosTurnos\frontend\node_modules\node-windows\lib\wrapper.js --file C:\AluminiosTurnos\frontend\server-frontend.js --scriptoptions= --log "Aluminios Turnos Frontend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2026-02-25 10:01:12 - Started 9708
+2026-02-25 10:35:47 - Stopping aluminiosturnosfrontend.exe
+2026-02-25 10:35:47 - ProcessKill 9708
+2026-02-25 10:35:48 - Found child process: 952 Name: conhost.exe
+2026-02-25 10:35:48 - Found child process: 8564 Name: node.exe
+2026-02-25 10:35:48 - Stopping process 952
+2026-02-25 10:35:48 - Send SIGINT 952
+2026-02-25 10:35:48 - SIGINT to 952 failed - Killing as fallback
+2026-02-25 10:35:48 - Found child process: 19676 Name: cmd.exe
+2026-02-25 10:35:49 - Found child process: 1396 Name: conhost.exe
+2026-02-25 10:35:49 - Found child process: 4248 Name: node.exe
+2026-02-25 10:35:49 - Stopping process 1396
+2026-02-25 10:35:49 - Send SIGINT 1396
+2026-02-25 10:35:49 - SIGINT to 1396 failed - Killing as fallback
+2026-02-25 10:35:49 - Found child process: 20380 Name: cmd.exe
+2026-02-25 10:35:49 - Found child process: 17048 Name: node.exe
+2026-02-25 10:35:49 - Stopping process 17048
+2026-02-25 10:35:49 - Send SIGINT 17048
+2026-02-25 10:35:49 - SIGINT to 17048 failed - Killing as fallback
+2026-02-25 10:35:49 - Stopping process 20380
+2026-02-25 10:35:49 - Send SIGINT 20380
+2026-02-25 10:35:49 - SIGINT to 20380 failed - Killing as fallback
+2026-02-25 10:35:49 - Stopping process 4248
+2026-02-25 10:35:49 - Send SIGINT 4248
+2026-02-25 10:35:49 - SIGINT to 4248 failed - Killing as fallback
+2026-02-25 10:35:49 - Stopping process 19676
+2026-02-25 10:35:49 - Send SIGINT 19676
+2026-02-25 10:35:49 - SIGINT to 19676 failed - Killing as fallback
+2026-02-25 10:35:49 - Stopping process 8564
+2026-02-25 10:35:49 - Send SIGINT 8564
+2026-02-25 10:35:49 - SIGINT to 8564 failed - Killing as fallback
+2026-02-25 10:35:49 - Stop exception
+Message:Acceso denegado
+Stacktrace:   en System.Diagnostics.Process.Kill()
+   en winsw.WrapperService.StopProcess(Int32 pid)
+   en winsw.WrapperService.StopProcessAndChildren(Int32 pid)
+   en winsw.WrapperService.StopProcessAndChildren(Int32 pid)
+   en winsw.WrapperService.StopIt()
+   en winsw.WrapperService.OnStop()
+2026-02-25 10:36:48 - Starting C:\Program Files\nodejs\node.exe  --harmony --max_old_space_size=2048 C:\AluminiosTurnos\frontend\node_modules\node-windows\lib\wrapper.js --file C:\AluminiosTurnos\frontend\server-frontend.js --scriptoptions= --log "Aluminios Turnos Frontend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2026-02-25 10:36:48 - Started 3800
+2026-02-26 16:44:45 - Stopping aluminiosturnosfrontend.exe
+2026-02-26 16:44:45 - ProcessKill 3800
+2026-02-26 16:44:45 - Found child process: 12804 Name: conhost.exe
+2026-02-26 16:44:45 - Found child process: 14596 Name: node.exe
+2026-02-26 16:44:45 - Stopping process 12804
+2026-02-26 16:44:45 - Send SIGINT 12804
+2026-02-26 16:44:45 - SIGINT to 12804 failed - Killing as fallback
+2026-02-26 16:44:45 - Found child process: 7532 Name: cmd.exe
+2026-02-26 16:44:46 - Found child process: 14920 Name: conhost.exe
+2026-02-26 16:44:46 - Found child process: 5936 Name: node.exe
+2026-02-26 16:44:46 - Stopping process 14920
+2026-02-26 16:44:46 - Send SIGINT 14920
+2026-02-26 16:44:46 - SIGINT to 14920 failed - Killing as fallback
+2026-02-26 16:44:46 - Found child process: 11232 Name: cmd.exe
+2026-02-26 16:44:46 - Found child process: 21100 Name: node.exe
+2026-02-26 16:44:46 - Stopping process 21100
+2026-02-26 16:44:46 - Send SIGINT 21100
+2026-02-26 16:44:46 - SIGINT to 21100 failed - Killing as fallback
+2026-02-26 16:44:46 - Stopping process 11232
+2026-02-26 16:44:46 - Send SIGINT 11232
+2026-02-26 16:44:46 - SIGINT to 11232 failed - Killing as fallback
+2026-02-26 16:44:46 - Stopping process 5936
+2026-02-26 16:44:46 - Send SIGINT 5936
+2026-02-26 16:44:46 - SIGINT to 5936 failed - Killing as fallback
+2026-02-26 16:44:46 - Stopping process 7532
+2026-02-26 16:44:46 - Send SIGINT 7532
+2026-02-26 16:44:46 - SIGINT to 7532 failed - Killing as fallback
+2026-02-26 16:44:46 - Stopping process 14596
+2026-02-26 16:44:46 - Send SIGINT 14596
+2026-02-26 16:44:46 - SIGINT to 14596 failed - Killing as fallback
+2026-02-26 16:44:46 - Stopping process 3800
+2026-02-26 16:44:46 - Send SIGINT 3800
+2026-02-26 16:44:46 - SIGINT to 3800 failed - Killing as fallback
+2026-02-26 16:44:46 - Finished aluminiosturnosfrontend.exe
+2026-02-26 16:45:46 - Starting C:\Program Files\nodejs\node.exe  --harmony --max_old_space_size=2048 C:\AluminiosTurnos\frontend\node_modules\node-windows\lib\wrapper.js --file C:\AluminiosTurnos\frontend\server-frontend.js --scriptoptions= --log "Aluminios Turnos Frontend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2026-02-26 16:45:46 - Started 20892
+2026-02-26 16:47:16 - Stopping aluminiosturnosfrontend.exe
+2026-02-26 16:47:16 - ProcessKill 20892
+2026-02-26 16:47:16 - Found child process: 16068 Name: conhost.exe
+2026-02-26 16:47:16 - Found child process: 13564 Name: node.exe
+2026-02-26 16:47:16 - Stopping process 16068
+2026-02-26 16:47:17 - Send SIGINT 16068
+2026-02-26 16:47:17 - SIGINT to 16068 failed - Killing as fallback
+2026-02-26 16:47:17 - Found child process: 20612 Name: cmd.exe
+2026-02-26 16:47:17 - Found child process: 4540 Name: conhost.exe
+2026-02-26 16:47:17 - Found child process: 9868 Name: node.exe
+2026-02-26 16:47:17 - Stopping process 4540
+2026-02-26 16:47:17 - Send SIGINT 4540
+2026-02-26 16:47:17 - SIGINT to 4540 failed - Killing as fallback
+2026-02-26 16:47:17 - Found child process: 20636 Name: cmd.exe
+2026-02-26 16:47:18 - Found child process: 20976 Name: node.exe
+2026-02-26 16:47:18 - Stopping process 20976
+2026-02-26 16:47:18 - Send SIGINT 20976
+2026-02-26 16:47:18 - SIGINT to 20976 failed - Killing as fallback
+2026-02-26 16:47:18 - Stopping process 20636
+2026-02-26 16:47:18 - Send SIGINT 20636
+2026-02-26 16:47:18 - SIGINT to 20636 failed - Killing as fallback
+2026-02-26 16:47:18 - Stopping process 9868
+2026-02-26 16:47:18 - Send SIGINT 9868
+2026-02-26 16:47:18 - SIGINT to 9868 failed - Killing as fallback
+2026-02-26 16:47:18 - Stopping process 20612
+2026-02-26 16:47:18 - Send SIGINT 20612
+2026-02-26 16:47:18 - SIGINT to 20612 failed - Killing as fallback
+2026-02-26 16:47:18 - Stopping process 13564
+2026-02-26 16:47:18 - Send SIGINT 13564
+2026-02-26 16:47:18 - SIGINT to 13564 failed - Killing as fallback
+2026-02-26 16:47:18 - Stop exception
+Message:Acceso denegado
+Stacktrace:   en System.Diagnostics.Process.Kill()
+   en winsw.WrapperService.StopProcess(Int32 pid)
+   en winsw.WrapperService.StopProcessAndChildren(Int32 pid)
+   en winsw.WrapperService.StopProcessAndChildren(Int32 pid)
+   en winsw.WrapperService.StopIt()
+   en winsw.WrapperService.OnStop()
+2026-02-26 16:48:00 - Starting C:\Program Files\nodejs\node.exe  --harmony --max_old_space_size=2048 C:\AluminiosTurnos\frontend\node_modules\node-windows\lib\wrapper.js --file C:\AluminiosTurnos\frontend\server-frontend.js --scriptoptions= --log "Aluminios Turnos Frontend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2026-02-26 16:48:00 - Started 20912
+2026-03-03 11:26:09 - Stopping aluminiosturnosfrontend.exe
+2026-03-03 11:26:09 - ProcessKill 20912
+2026-03-03 11:26:09 - Found child process: 7832 Name: conhost.exe
+2026-03-03 11:26:09 - Found child process: 9368 Name: node.exe
+2026-03-03 11:26:10 - Stopping process 7832
+2026-03-03 11:26:10 - Send SIGINT 7832
+2026-03-03 11:26:10 - SIGINT to 7832 failed - Killing as fallback
+2026-03-03 11:26:10 - Found child process: 21008 Name: cmd.exe
+2026-03-03 11:26:10 - Found child process: 17520 Name: conhost.exe
+2026-03-03 11:26:10 - Found child process: 18632 Name: node.exe
+2026-03-03 11:26:10 - Stopping process 17520
+2026-03-03 11:26:10 - Send SIGINT 17520
+2026-03-03 11:26:10 - SIGINT to 17520 failed - Killing as fallback
+2026-03-03 11:26:11 - Found child process: 13008 Name: cmd.exe
+2026-03-03 11:26:11 - Found child process: 10604 Name: node.exe
+2026-03-03 11:26:11 - Stopping process 10604
+2026-03-03 11:26:11 - Send SIGINT 10604
+2026-03-03 11:26:11 - SIGINT to 10604 failed - Killing as fallback
+2026-03-03 11:26:11 - Stopping process 13008
+2026-03-03 11:26:11 - Send SIGINT 13008
+2026-03-03 11:26:11 - SIGINT to 13008 failed - Killing as fallback
+2026-03-03 11:26:11 - Stopping process 18632
+2026-03-03 11:26:11 - Send SIGINT 18632
+2026-03-03 11:26:11 - SIGINT to 18632 failed - Killing as fallback
+2026-03-03 11:26:11 - Stopping process 21008
+2026-03-03 11:26:11 - Send SIGINT 21008
+2026-03-03 11:26:11 - SIGINT to 21008 failed - Killing as fallback
+2026-03-03 11:26:11 - Stopping process 9368
+2026-03-03 11:26:11 - Send SIGINT 9368
+2026-03-03 11:26:11 - SIGINT to 9368 failed - Killing as fallback
+2026-03-03 11:26:11 - Stopping process 20912
+2026-03-03 11:26:11 - Send SIGINT 20912
+2026-03-03 11:26:11 - SIGINT to 20912 failed - Killing as fallback
+2026-03-03 11:26:11 - Finished aluminiosturnosfrontend.exe
+2026-03-03 11:27:11 - Starting C:\Program Files\nodejs\node.exe  --harmony --max_old_space_size=2048 C:\AluminiosTurnos\frontend\node_modules\node-windows\lib\wrapper.js --file C:\AluminiosTurnos\frontend\server-frontend.js --scriptoptions= --log "Aluminios Turnos Frontend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2026-03-03 11:27:11 - Started 8380
+2026-03-03 11:55:20 - Stopping aluminiosturnosfrontend.exe
+2026-03-03 11:55:20 - ProcessKill 8380
+2026-03-03 11:55:20 - Found child process: 6188 Name: conhost.exe
+2026-03-03 11:55:20 - Found child process: 15752 Name: node.exe
+2026-03-03 11:55:21 - Stopping process 6188
+2026-03-03 11:55:21 - Send SIGINT 6188
+2026-03-03 11:55:21 - SIGINT to 6188 failed - Killing as fallback
+2026-03-03 11:55:21 - Found child process: 18632 Name: cmd.exe
+2026-03-03 11:55:21 - Found child process: 19104 Name: conhost.exe
+2026-03-03 11:55:21 - Found child process: 11352 Name: node.exe
+2026-03-03 11:55:21 - Stopping process 19104
+2026-03-03 11:55:21 - Send SIGINT 19104
+2026-03-03 11:55:21 - SIGINT to 19104 failed - Killing as fallback
+2026-03-03 11:55:22 - Found child process: 8668 Name: cmd.exe
+2026-03-03 11:55:22 - Found child process: 16088 Name: node.exe
+2026-03-03 11:55:22 - Stopping process 16088
+2026-03-03 11:55:22 - Send SIGINT 16088
+2026-03-03 11:55:22 - SIGINT to 16088 failed - Killing as fallback
+2026-03-03 11:55:22 - Stopping process 8668
+2026-03-03 11:55:22 - Send SIGINT 8668
+2026-03-03 11:55:22 - SIGINT to 8668 failed - Killing as fallback
+2026-03-03 11:55:22 - Stopping process 11352
+2026-03-03 11:55:22 - Send SIGINT 11352
+2026-03-03 11:55:22 - SIGINT to 11352 failed - Killing as fallback
+2026-03-03 11:55:22 - Stopping process 18632
+2026-03-03 11:55:22 - Send SIGINT 18632
+2026-03-03 11:55:22 - SIGINT to 18632 failed - Killing as fallback
+2026-03-03 11:55:22 - Stopping process 15752
+2026-03-03 11:55:22 - Send SIGINT 15752
+2026-03-03 11:55:22 - SIGINT to 15752 failed - Killing as fallback
+2026-03-03 11:55:22 - Stop exception
+Message:Acceso denegado
+Stacktrace:   en System.Diagnostics.Process.Kill()
+   en winsw.WrapperService.StopProcess(Int32 pid)
+   en winsw.WrapperService.StopProcessAndChildren(Int32 pid)
+   en winsw.WrapperService.StopProcessAndChildren(Int32 pid)
+   en winsw.WrapperService.StopIt()
+   en winsw.WrapperService.OnStop()
+2026-03-03 11:56:50 - Starting C:\Program Files\nodejs\node.exe  --harmony --max_old_space_size=2048 C:\AluminiosTurnos\frontend\node_modules\node-windows\lib\wrapper.js --file C:\AluminiosTurnos\frontend\server-frontend.js --scriptoptions= --log "Aluminios Turnos Frontend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2026-03-03 11:56:50 - Started 19068
+2026-03-03 11:59:26 - Stopping aluminiosturnosfrontend.exe
+2026-03-03 11:59:26 - ProcessKill 19068
+2026-03-03 11:59:26 - Found child process: 13164 Name: conhost.exe
+2026-03-03 11:59:26 - Found child process: 20692 Name: node.exe
+2026-03-03 11:59:26 - Stopping process 13164
+2026-03-03 11:59:26 - Send SIGINT 13164
+2026-03-03 11:59:26 - SIGINT to 13164 failed - Killing as fallback
+2026-03-03 11:59:26 - Found child process: 8412 Name: cmd.exe
+2026-03-03 11:59:27 - Found child process: 14540 Name: conhost.exe
+2026-03-03 11:59:27 - Found child process: 17736 Name: node.exe
+2026-03-03 11:59:27 - Stopping process 14540
+2026-03-03 11:59:27 - Send SIGINT 14540
+2026-03-03 11:59:27 - SIGINT to 14540 failed - Killing as fallback
+2026-03-03 11:59:27 - Found child process: 16628 Name: cmd.exe
+2026-03-03 11:59:27 - Found child process: 17272 Name: node.exe
+2026-03-03 11:59:27 - Stopping process 17272
+2026-03-03 11:59:27 - Send SIGINT 17272
+2026-03-03 11:59:27 - SIGINT to 17272 failed - Killing as fallback
+2026-03-03 11:59:27 - Stopping process 16628
+2026-03-03 11:59:27 - Send SIGINT 16628
+2026-03-03 11:59:27 - SIGINT to 16628 failed - Killing as fallback
+2026-03-03 11:59:27 - Stopping process 17736
+2026-03-03 11:59:28 - Send SIGINT 17736
+2026-03-03 11:59:28 - SIGINT to 17736 failed - Killing as fallback
+2026-03-03 11:59:28 - Stopping process 8412
+2026-03-03 11:59:28 - Send SIGINT 8412
+2026-03-03 11:59:28 - SIGINT to 8412 failed - Killing as fallback
+2026-03-03 11:59:28 - Stopping process 20692
+2026-03-03 11:59:28 - Send SIGINT 20692
+2026-03-03 11:59:28 - SIGINT to 20692 failed - Killing as fallback
+2026-03-03 11:59:28 - Stopping process 19068
+2026-03-03 11:59:28 - Send SIGINT 19068
+2026-03-03 11:59:28 - SIGINT to 19068 failed - Killing as fallback
+2026-03-03 11:59:28 - Finished aluminiosturnosfrontend.exe
+2026-03-03 12:00:20 - Starting C:\Program Files\nodejs\node.exe  --harmony --max_old_space_size=2048 C:\AluminiosTurnos\frontend\node_modules\node-windows\lib\wrapper.js --file C:\AluminiosTurnos\frontend\server-frontend.js --scriptoptions= --log "Aluminios Turnos Frontend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2026-03-03 12:00:20 - Started 324
+2026-03-03 12:21:47 - Stopping aluminiosturnosfrontend.exe
+2026-03-03 12:21:47 - ProcessKill 324
+2026-03-03 12:21:47 - Found child process: 10540 Name: conhost.exe
+2026-03-03 12:21:47 - Found child process: 20316 Name: node.exe
+2026-03-03 12:21:47 - Stopping process 10540
+2026-03-03 12:21:47 - Send SIGINT 10540
+2026-03-03 12:21:47 - SIGINT to 10540 failed - Killing as fallback
+2026-03-03 12:21:48 - Found child process: 5640 Name: cmd.exe
+2026-03-03 12:21:48 - Found child process: 14192 Name: conhost.exe
+2026-03-03 12:21:48 - Found child process: 15240 Name: node.exe
+2026-03-03 12:21:48 - Stopping process 14192
+2026-03-03 12:21:48 - Send SIGINT 14192
+2026-03-03 12:21:48 - SIGINT to 14192 failed - Killing as fallback
+2026-03-03 12:21:48 - Found child process: 1756 Name: cmd.exe
+2026-03-03 12:21:49 - Found child process: 17728 Name: node.exe
+2026-03-03 12:21:49 - Stopping process 17728
+2026-03-03 12:21:49 - Send SIGINT 17728
+2026-03-03 12:21:49 - SIGINT to 17728 failed - Killing as fallback
+2026-03-03 12:21:49 - Stopping process 1756
+2026-03-03 12:21:49 - Send SIGINT 1756
+2026-03-03 12:21:49 - SIGINT to 1756 failed - Killing as fallback
+2026-03-03 12:21:49 - Stopping process 15240
+2026-03-03 12:21:49 - Send SIGINT 15240
+2026-03-03 12:21:49 - SIGINT to 15240 failed - Killing as fallback
+2026-03-03 12:21:49 - Stopping process 5640
+2026-03-03 12:21:49 - Send SIGINT 5640
+2026-03-03 12:21:49 - SIGINT to 5640 failed - Killing as fallback
+2026-03-03 12:21:49 - Stopping process 20316
+2026-03-03 12:21:49 - Send SIGINT 20316
+2026-03-03 12:21:49 - SIGINT to 20316 failed - Killing as fallback
+2026-03-03 12:21:49 - Stop exception
+Message:Acceso denegado
+Stacktrace:   en System.Diagnostics.Process.Kill()
+   en winsw.WrapperService.StopProcess(Int32 pid)
+   en winsw.WrapperService.StopProcessAndChildren(Int32 pid)
+   en winsw.WrapperService.StopProcessAndChildren(Int32 pid)
+   en winsw.WrapperService.StopIt()
+   en winsw.WrapperService.OnStop()
+2026-03-03 12:22:24 - Starting C:\Program Files\nodejs\node.exe  --harmony --max_old_space_size=2048 C:\AluminiosTurnos\frontend\node_modules\node-windows\lib\wrapper.js --file C:\AluminiosTurnos\frontend\server-frontend.js --scriptoptions= --log "Aluminios Turnos Frontend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2026-03-03 12:22:24 - Started 13400
+2026-03-03 12:22:56 - Stopping aluminiosturnosfrontend.exe
+2026-03-03 12:22:56 - ProcessKill 13400
+2026-03-03 12:22:56 - Found child process: 21080 Name: conhost.exe
+2026-03-03 12:22:56 - Found child process: 20260 Name: node.exe
+2026-03-03 12:22:57 - Stopping process 21080
+2026-03-03 12:22:57 - Send SIGINT 21080
+2026-03-03 12:22:57 - SIGINT to 21080 failed - Killing as fallback
+2026-03-03 12:22:57 - Found child process: 12496 Name: cmd.exe
+2026-03-03 12:22:57 - Found child process: 5272 Name: conhost.exe
+2026-03-03 12:22:57 - Found child process: 12444 Name: node.exe
+2026-03-03 12:22:57 - Stopping process 5272
+2026-03-03 12:22:57 - Send SIGINT 5272
+2026-03-03 12:22:57 - SIGINT to 5272 failed - Killing as fallback
+2026-03-03 12:22:58 - Found child process: 12588 Name: cmd.exe
+2026-03-03 12:22:58 - Found child process: 13380 Name: node.exe
+2026-03-03 12:22:58 - Stopping process 13380
+2026-03-03 12:22:58 - Send SIGINT 13380
+2026-03-03 12:22:58 - SIGINT to 13380 failed - Killing as fallback
+2026-03-03 12:22:58 - Stopping process 12588
+2026-03-03 12:22:58 - Send SIGINT 12588
+2026-03-03 12:22:58 - SIGINT to 12588 failed - Killing as fallback
+2026-03-03 12:22:58 - Stopping process 12444
+2026-03-03 12:22:58 - Send SIGINT 12444
+2026-03-03 12:22:58 - SIGINT to 12444 failed - Killing as fallback
+2026-03-03 12:22:58 - Stopping process 12496
+2026-03-03 12:22:58 - Send SIGINT 12496
+2026-03-03 12:22:58 - SIGINT to 12496 failed - Killing as fallback
+2026-03-03 12:22:58 - Stopping process 20260
+2026-03-03 12:22:58 - Send SIGINT 20260
+2026-03-03 12:22:58 - SIGINT to 20260 failed - Killing as fallback
+2026-03-03 12:22:58 - Stop exception
+Message:Acceso denegado
+Stacktrace:   en System.Diagnostics.Process.Kill()
+   en winsw.WrapperService.StopProcess(Int32 pid)
+   en winsw.WrapperService.StopProcessAndChildren(Int32 pid)
+   en winsw.WrapperService.StopProcessAndChildren(Int32 pid)
+   en winsw.WrapperService.StopIt()
+   en winsw.WrapperService.OnStop()
+2026-03-03 12:23:24 - Starting C:\Program Files\nodejs\node.exe  --harmony --max_old_space_size=2048 C:\AluminiosTurnos\frontend\node_modules\node-windows\lib\wrapper.js --file C:\AluminiosTurnos\frontend\server-frontend.js --scriptoptions= --log "Aluminios Turnos Frontend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2026-03-03 12:23:24 - Started 9072
+2026-03-03 12:24:08 - Starting C:\Program Files\nodejs\node.exe  --harmony --max_old_space_size=2048 C:\AluminiosTurnos\frontend\node_modules\node-windows\lib\wrapper.js --file C:\AluminiosTurnos\frontend\server-frontend.js --scriptoptions= --log "Aluminios Turnos Frontend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2026-03-03 12:24:08 - Started 11888
+2026-03-03 13:04:15 - Stopping aluminiosturnosfrontend.exe
+2026-03-03 13:04:15 - ProcessKill 11888
+2026-03-03 13:04:15 - Found child process: 11488 Name: conhost.exe
+2026-03-03 13:04:15 - Found child process: 5008 Name: node.exe
+2026-03-03 13:04:15 - Stopping process 11488
+2026-03-03 13:04:15 - Send SIGINT 11488
+2026-03-03 13:04:15 - SIGINT to 11488 failed - Killing as fallback
+2026-03-03 13:04:16 - Found child process: 13084 Name: cmd.exe
+2026-03-03 13:04:16 - Found child process: 6268 Name: conhost.exe
+2026-03-03 13:04:16 - Found child process: 5548 Name: node.exe
+2026-03-03 13:04:16 - Stopping process 6268
+2026-03-03 13:04:16 - Send SIGINT 6268
+2026-03-03 13:04:16 - SIGINT to 6268 failed - Killing as fallback
+2026-03-03 13:04:16 - Found child process: 14828 Name: cmd.exe
+2026-03-03 13:04:17 - Found child process: 20680 Name: node.exe
+2026-03-03 13:04:17 - Stopping process 20680
+2026-03-03 13:04:17 - Send SIGINT 20680
+2026-03-03 13:04:17 - SIGINT to 20680 failed - Killing as fallback
+2026-03-03 13:04:17 - Stopping process 14828
+2026-03-03 13:04:17 - Send SIGINT 14828
+2026-03-03 13:04:17 - SIGINT to 14828 failed - Killing as fallback
+2026-03-03 13:04:17 - Stopping process 5548
+2026-03-03 13:04:17 - Send SIGINT 5548
+2026-03-03 13:04:17 - SIGINT to 5548 failed - Killing as fallback
+2026-03-03 13:04:17 - Stopping process 13084
+2026-03-03 13:04:17 - Send SIGINT 13084
+2026-03-03 13:04:17 - SIGINT to 13084 failed - Killing as fallback
+2026-03-03 13:04:17 - Stopping process 5008
+2026-03-03 13:04:17 - Send SIGINT 5008
+2026-03-03 13:04:17 - SIGINT to 5008 failed - Killing as fallback
+2026-03-03 13:04:17 - Stop exception
+Message:Acceso denegado
+Stacktrace:   en System.Diagnostics.Process.Kill()
+   en winsw.WrapperService.StopProcess(Int32 pid)
+   en winsw.WrapperService.StopProcessAndChildren(Int32 pid)
+   en winsw.WrapperService.StopProcessAndChildren(Int32 pid)
+   en winsw.WrapperService.StopIt()
+   en winsw.WrapperService.OnStop()
+2026-03-03 13:04:46 - Starting C:\Program Files\nodejs\node.exe  --harmony --max_old_space_size=2048 C:\AluminiosTurnos\frontend\node_modules\node-windows\lib\wrapper.js --file C:\AluminiosTurnos\frontend\server-frontend.js --scriptoptions= --log "Aluminios Turnos Frontend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2026-03-03 13:04:46 - Started 15296
+2026-03-03 13:05:27 - Starting C:\Program Files\nodejs\node.exe  --harmony --max_old_space_size=2048 C:\AluminiosTurnos\frontend\node_modules\node-windows\lib\wrapper.js --file C:\AluminiosTurnos\frontend\server-frontend.js --scriptoptions= --log "Aluminios Turnos Frontend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2026-03-03 13:05:27 - Started 5024
+2026-03-03 14:21:00 - Stopping aluminiosturnosfrontend.exe
+2026-03-03 14:21:00 - ProcessKill 5024
+2026-03-03 14:21:00 - Found child process: 20448 Name: conhost.exe
+2026-03-03 14:21:00 - Found child process: 6300 Name: node.exe
+2026-03-03 14:21:00 - Stopping process 20448
+2026-03-03 14:21:00 - Send SIGINT 20448
+2026-03-03 14:21:00 - SIGINT to 20448 failed - Killing as fallback
+2026-03-03 14:21:00 - Found child process: 20968 Name: cmd.exe
+2026-03-03 14:21:01 - Found child process: 10760 Name: conhost.exe
+2026-03-03 14:21:01 - Found child process: 13544 Name: node.exe
+2026-03-03 14:21:01 - Stopping process 10760
+2026-03-03 14:21:01 - Send SIGINT 10760
+2026-03-03 14:21:01 - SIGINT to 10760 failed - Killing as fallback
+2026-03-03 14:21:01 - Found child process: 19068 Name: cmd.exe
+2026-03-03 14:21:01 - Found child process: 3500 Name: node.exe
+2026-03-03 14:21:02 - Stopping process 3500
+2026-03-03 14:21:02 - Send SIGINT 3500
+2026-03-03 14:21:02 - SIGINT to 3500 failed - Killing as fallback
+2026-03-03 14:21:02 - Stopping process 19068
+2026-03-03 14:21:02 - Send SIGINT 19068
+2026-03-03 14:21:02 - SIGINT to 19068 failed - Killing as fallback
+2026-03-03 14:21:02 - Stopping process 13544
+2026-03-03 14:21:02 - Send SIGINT 13544
+2026-03-03 14:21:02 - SIGINT to 13544 failed - Killing as fallback
+2026-03-03 14:21:02 - Stopping process 20968
+2026-03-03 14:21:02 - Send SIGINT 20968
+2026-03-03 14:21:02 - SIGINT to 20968 failed - Killing as fallback
+2026-03-03 14:21:02 - Stopping process 6300
+2026-03-03 14:21:02 - Send SIGINT 6300
+2026-03-03 14:21:02 - SIGINT to 6300 failed - Killing as fallback
+2026-03-03 14:21:02 - Stop exception
+Message:Acceso denegado
+Stacktrace:   en System.Diagnostics.Process.Kill()
+   en winsw.WrapperService.StopProcess(Int32 pid)
+   en winsw.WrapperService.StopProcessAndChildren(Int32 pid)
+   en winsw.WrapperService.StopProcessAndChildren(Int32 pid)
+   en winsw.WrapperService.StopIt()
+   en winsw.WrapperService.OnStop()
+2026-03-03 14:21:32 - Starting C:\Program Files\nodejs\node.exe  --harmony --max_old_space_size=2048 C:\AluminiosTurnos\frontend\node_modules\node-windows\lib\wrapper.js --file C:\AluminiosTurnos\frontend\server-frontend.js --scriptoptions= --log "Aluminios Turnos Frontend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2026-03-03 14:21:32 - Started 7932
+2026-03-03 14:21:54 - Stopping aluminiosturnosfrontend.exe
+2026-03-03 14:21:54 - ProcessKill 7932
+2026-03-03 14:21:54 - Found child process: 15168 Name: conhost.exe
+2026-03-03 14:21:54 - Found child process: 5420 Name: node.exe
+2026-03-03 14:21:54 - Stopping process 15168
+2026-03-03 14:21:54 - Send SIGINT 15168
+2026-03-03 14:21:54 - SIGINT to 15168 failed - Killing as fallback
+2026-03-03 14:21:55 - Found child process: 18180 Name: cmd.exe
+2026-03-03 14:21:55 - Found child process: 9412 Name: conhost.exe
+2026-03-03 14:21:55 - Found child process: 11348 Name: node.exe
+2026-03-03 14:21:55 - Stopping process 9412
+2026-03-03 14:21:55 - Send SIGINT 9412
+2026-03-03 14:21:55 - SIGINT to 9412 failed - Killing as fallback
+2026-03-03 14:21:55 - Found child process: 9068 Name: cmd.exe
+2026-03-03 14:21:56 - Found child process: 13544 Name: node.exe
+2026-03-03 14:21:56 - Stopping process 13544
+2026-03-03 14:21:56 - Send SIGINT 13544
+2026-03-03 14:21:56 - SIGINT to 13544 failed - Killing as fallback
+2026-03-03 14:21:56 - Stopping process 9068
+2026-03-03 14:21:56 - Send SIGINT 9068
+2026-03-03 14:21:56 - SIGINT to 9068 failed - Killing as fallback
+2026-03-03 14:21:56 - Stopping process 11348
+2026-03-03 14:21:56 - Send SIGINT 11348
+2026-03-03 14:21:56 - SIGINT to 11348 failed - Killing as fallback
+2026-03-03 14:21:56 - Stopping process 18180
+2026-03-03 14:21:56 - Send SIGINT 18180
+2026-03-03 14:21:56 - SIGINT to 18180 failed - Killing as fallback
+2026-03-03 14:21:56 - Stopping process 5420
+2026-03-03 14:21:56 - Send SIGINT 5420
+2026-03-03 14:21:56 - SIGINT to 5420 failed - Killing as fallback
+2026-03-03 14:21:56 - Stop exception
+Message:Acceso denegado
+Stacktrace:   en System.Diagnostics.Process.Kill()
+   en winsw.WrapperService.StopProcess(Int32 pid)
+   en winsw.WrapperService.StopProcessAndChildren(Int32 pid)
+   en winsw.WrapperService.StopProcessAndChildren(Int32 pid)
+   en winsw.WrapperService.StopIt()
+   en winsw.WrapperService.OnStop()
+2026-03-03 14:22:18 - Starting C:\Program Files\nodejs\node.exe  --harmony --max_old_space_size=2048 C:\AluminiosTurnos\frontend\node_modules\node-windows\lib\wrapper.js --file C:\AluminiosTurnos\frontend\server-frontend.js --scriptoptions= --log "Aluminios Turnos Frontend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2026-03-03 14:22:18 - Started 7020
+2026-03-03 14:22:51 - Starting C:\Program Files\nodejs\node.exe  --harmony --max_old_space_size=2048 C:\AluminiosTurnos\frontend\node_modules\node-windows\lib\wrapper.js --file C:\AluminiosTurnos\frontend\server-frontend.js --scriptoptions= --log "Aluminios Turnos Frontend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2026-03-03 14:22:51 - Started 16544
+2026-03-03 14:23:59 - Stopping aluminiosturnosfrontend.exe
+2026-03-03 14:23:59 - ProcessKill 16544
+2026-03-03 14:23:59 - Found child process: 9524 Name: conhost.exe
+2026-03-03 14:23:59 - Found child process: 18216 Name: node.exe
+2026-03-03 14:23:59 - Stopping process 9524
+2026-03-03 14:24:00 - Send SIGINT 9524
+2026-03-03 14:24:00 - SIGINT to 9524 failed - Killing as fallback
+2026-03-03 14:24:00 - Found child process: 18880 Name: cmd.exe
+2026-03-03 14:24:00 - Found child process: 3408 Name: conhost.exe
+2026-03-03 14:24:00 - Found child process: 13028 Name: node.exe
+2026-03-03 14:24:00 - Stopping process 3408
+2026-03-03 14:24:00 - Send SIGINT 3408
+2026-03-03 14:24:00 - SIGINT to 3408 failed - Killing as fallback
+2026-03-03 14:24:00 - Found child process: 14564 Name: cmd.exe
+2026-03-03 14:24:01 - Found child process: 10584 Name: node.exe
+2026-03-03 14:24:01 - Stopping process 10584
+2026-03-03 14:24:01 - Send SIGINT 10584
+2026-03-03 14:24:01 - SIGINT to 10584 failed - Killing as fallback
+2026-03-03 14:24:01 - Stopping process 14564
+2026-03-03 14:24:01 - Send SIGINT 14564
+2026-03-03 14:24:01 - SIGINT to 14564 failed - Killing as fallback
+2026-03-03 14:24:01 - Stopping process 13028
+2026-03-03 14:24:01 - Send SIGINT 13028
+2026-03-03 14:24:01 - SIGINT to 13028 failed - Killing as fallback
+2026-03-03 14:24:01 - Stopping process 18880
+2026-03-03 14:24:01 - Send SIGINT 18880
+2026-03-03 14:24:01 - SIGINT to 18880 failed - Killing as fallback
+2026-03-03 14:24:01 - Stopping process 18216
+2026-03-03 14:24:01 - Send SIGINT 18216
+2026-03-03 14:24:01 - SIGINT to 18216 failed - Killing as fallback
+2026-03-03 14:24:01 - Stopping process 16544
+2026-03-03 14:24:01 - Send SIGINT 16544
+2026-03-03 14:24:01 - SIGINT to 16544 failed - Killing as fallback
+2026-03-03 14:24:01 - Finished aluminiosturnosfrontend.exe
+2026-03-03 14:24:18 - Starting C:\Program Files\nodejs\node.exe  --harmony --max_old_space_size=2048 C:\AluminiosTurnos\frontend\node_modules\node-windows\lib\wrapper.js --file C:\AluminiosTurnos\frontend\server-frontend.js --scriptoptions= --log "Aluminios Turnos Frontend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2026-03-03 14:24:18 - Started 17244
+2026-03-04 14:24:33 - Stopping aluminiosturnosfrontend.exe
+2026-03-04 14:24:33 - ProcessKill 17244
+2026-03-04 14:24:33 - Shutdown exception
+Message:Se está cerrando el sistema.
+
+Stacktrace:   en System.Runtime.InteropServices.Marshal.ThrowExceptionForHRInternal(Int32 errorCode, IntPtr errorInfo)
+   en System.Management.ManagementScope.InitializeGuts(Object o)
+   en System.Management.ManagementScope.Initialize()
+   en System.Management.ManagementObjectSearcher.Initialize()
+   en System.Management.ManagementObjectSearcher.Get()
+   en winsw.WrapperService.GetChildPids(Int32 pid)
+   en winsw.WrapperService.StopProcessAndChildren(Int32 pid)
+   en winsw.WrapperService.StopIt()
+   en winsw.WrapperService.OnShutdown()
+2026-03-04 14:25:00 - Starting C:\Program Files\nodejs\node.exe  --harmony --max_old_space_size=2048 C:\AluminiosTurnos\frontend\node_modules\node-windows\lib\wrapper.js --file C:\AluminiosTurnos\frontend\server-frontend.js --scriptoptions= --log "Aluminios Turnos Frontend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2026-03-04 14:25:00 - Started 4992

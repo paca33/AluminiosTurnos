@@ -1,0 +1,1002 @@
+(node:6800) [DEP0123] DeprecationWarning: Setting the TLS ServerName to an IP address is not permitted by RFC 6066. This will be ignored in a future version.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:10472) [DEP0123] DeprecationWarning: Setting the TLS ServerName to an IP address is not permitted by RFC 6066. This will be ignored in a future version.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:9452) [DEP0123] DeprecationWarning: Setting the TLS ServerName to an IP address is not permitted by RFC 6066. This will be ignored in a future version.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3001
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at app.listen (C:\AluminiosTurnos\backend\node_modules\express\lib\application.js:635:24)
+    at startServer (C:\AluminiosTurnos\backend\server.js:545:9)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -4091,
+  syscall: 'listen',
+  address: '::',
+  port: 3001
+}
+
+Node.js v24.11.1
+(node:6244) [DEP0123] DeprecationWarning: Setting the TLS ServerName to an IP address is not permitted by RFC 6066. This will be ignored in a future version.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3001
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at app.listen (C:\AluminiosTurnos\backend\node_modules\express\lib\application.js:635:24)
+    at startServer (C:\AluminiosTurnos\backend\server.js:545:9)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -4091,
+  syscall: 'listen',
+  address: '::',
+  port: 3001
+}
+
+Node.js v24.11.1
+(node:18196) [DEP0123] DeprecationWarning: Setting the TLS ServerName to an IP address is not permitted by RFC 6066. This will be ignored in a future version.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3001
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at app.listen (C:\AluminiosTurnos\backend\node_modules\express\lib\application.js:635:24)
+    at startServer (C:\AluminiosTurnos\backend\server.js:545:9)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -4091,
+  syscall: 'listen',
+  address: '::',
+  port: 3001
+}
+
+Node.js v24.11.1
+(node:18780) [DEP0123] DeprecationWarning: Setting the TLS ServerName to an IP address is not permitted by RFC 6066. This will be ignored in a future version.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3001
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at app.listen (C:\AluminiosTurnos\backend\node_modules\express\lib\application.js:635:24)
+    at startServer (C:\AluminiosTurnos\backend\server.js:545:9)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -4091,
+  syscall: 'listen',
+  address: '::',
+  port: 3001
+}
+
+Node.js v24.11.1
+(node:5384) [DEP0123] DeprecationWarning: Setting the TLS ServerName to an IP address is not permitted by RFC 6066. This will be ignored in a future version.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3001
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at app.listen (C:\AluminiosTurnos\backend\node_modules\express\lib\application.js:635:24)
+    at startServer (C:\AluminiosTurnos\backend\server.js:545:9)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -4091,
+  syscall: 'listen',
+  address: '::',
+  port: 3001
+}
+
+Node.js v24.11.1
+(node:7428) [DEP0123] DeprecationWarning: Setting the TLS ServerName to an IP address is not permitted by RFC 6066. This will be ignored in a future version.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3001
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at app.listen (C:\AluminiosTurnos\backend\node_modules\express\lib\application.js:635:24)
+    at startServer (C:\AluminiosTurnos\backend\server.js:545:9)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -4091,
+  syscall: 'listen',
+  address: '::',
+  port: 3001
+}
+
+Node.js v24.11.1
+(node:13932) [DEP0123] DeprecationWarning: Setting the TLS ServerName to an IP address is not permitted by RFC 6066. This will be ignored in a future version.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3001
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at app.listen (C:\AluminiosTurnos\backend\node_modules\express\lib\application.js:635:24)
+    at startServer (C:\AluminiosTurnos\backend\server.js:545:9)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -4091,
+  syscall: 'listen',
+  address: '::',
+  port: 3001
+}
+
+Node.js v24.11.1
+(node:11092) [DEP0123] DeprecationWarning: Setting the TLS ServerName to an IP address is not permitted by RFC 6066. This will be ignored in a future version.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3001
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at app.listen (C:\AluminiosTurnos\backend\node_modules\express\lib\application.js:635:24)
+    at startServer (C:\AluminiosTurnos\backend\server.js:545:9)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -4091,
+  syscall: 'listen',
+  address: '::',
+  port: 3001
+}
+
+Node.js v24.11.1
+(node:572) [DEP0123] DeprecationWarning: Setting the TLS ServerName to an IP address is not permitted by RFC 6066. This will be ignored in a future version.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3001
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at app.listen (C:\AluminiosTurnos\backend\node_modules\express\lib\application.js:635:24)
+    at startServer (C:\AluminiosTurnos\backend\server.js:545:9)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -4091,
+  syscall: 'listen',
+  address: '::',
+  port: 3001
+}
+
+Node.js v24.11.1
+(node:9416) [DEP0123] DeprecationWarning: Setting the TLS ServerName to an IP address is not permitted by RFC 6066. This will be ignored in a future version.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3001
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at app.listen (C:\AluminiosTurnos\backend\node_modules\express\lib\application.js:635:24)
+    at startServer (C:\AluminiosTurnos\backend\server.js:545:9)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -4091,
+  syscall: 'listen',
+  address: '::',
+  port: 3001
+}
+
+Node.js v24.11.1
+(node:9176) [DEP0123] DeprecationWarning: Setting the TLS ServerName to an IP address is not permitted by RFC 6066. This will be ignored in a future version.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3001
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at app.listen (C:\AluminiosTurnos\backend\node_modules\express\lib\application.js:635:24)
+    at startServer (C:\AluminiosTurnos\backend\server.js:545:9)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -4091,
+  syscall: 'listen',
+  address: '::',
+  port: 3001
+}
+
+Node.js v24.11.1
+(node:19020) [DEP0123] DeprecationWarning: Setting the TLS ServerName to an IP address is not permitted by RFC 6066. This will be ignored in a future version.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3001
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at app.listen (C:\AluminiosTurnos\backend\node_modules\express\lib\application.js:635:24)
+    at startServer (C:\AluminiosTurnos\backend\server.js:545:9)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -4091,
+  syscall: 'listen',
+  address: '::',
+  port: 3001
+}
+
+Node.js v24.11.1
+(node:16252) [DEP0123] DeprecationWarning: Setting the TLS ServerName to an IP address is not permitted by RFC 6066. This will be ignored in a future version.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3001
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at app.listen (C:\AluminiosTurnos\backend\node_modules\express\lib\application.js:635:24)
+    at startServer (C:\AluminiosTurnos\backend\server.js:545:9)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -4091,
+  syscall: 'listen',
+  address: '::',
+  port: 3001
+}
+
+Node.js v24.11.1
+(node:11640) [DEP0123] DeprecationWarning: Setting the TLS ServerName to an IP address is not permitted by RFC 6066. This will be ignored in a future version.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3001
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at app.listen (C:\AluminiosTurnos\backend\node_modules\express\lib\application.js:635:24)
+    at startServer (C:\AluminiosTurnos\backend\server.js:545:9)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -4091,
+  syscall: 'listen',
+  address: '::',
+  port: 3001
+}
+
+Node.js v24.11.1
+(node:13236) [DEP0123] DeprecationWarning: Setting the TLS ServerName to an IP address is not permitted by RFC 6066. This will be ignored in a future version.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3001
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at app.listen (C:\AluminiosTurnos\backend\node_modules\express\lib\application.js:635:24)
+    at startServer (C:\AluminiosTurnos\backend\server.js:545:9)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -4091,
+  syscall: 'listen',
+  address: '::',
+  port: 3001
+}
+
+Node.js v24.11.1
+(node:4744) [DEP0123] DeprecationWarning: Setting the TLS ServerName to an IP address is not permitted by RFC 6066. This will be ignored in a future version.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3001
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at app.listen (C:\AluminiosTurnos\backend\node_modules\express\lib\application.js:635:24)
+    at startServer (C:\AluminiosTurnos\backend\server.js:545:9)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -4091,
+  syscall: 'listen',
+  address: '::',
+  port: 3001
+}
+
+Node.js v24.11.1
+(node:11820) [DEP0123] DeprecationWarning: Setting the TLS ServerName to an IP address is not permitted by RFC 6066. This will be ignored in a future version.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3001
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at app.listen (C:\AluminiosTurnos\backend\node_modules\express\lib\application.js:635:24)
+    at startServer (C:\AluminiosTurnos\backend\server.js:545:9)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -4091,
+  syscall: 'listen',
+  address: '::',
+  port: 3001
+}
+
+Node.js v24.11.1
+(node:2164) [DEP0123] DeprecationWarning: Setting the TLS ServerName to an IP address is not permitted by RFC 6066. This will be ignored in a future version.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3001
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at app.listen (C:\AluminiosTurnos\backend\node_modules\express\lib\application.js:635:24)
+    at startServer (C:\AluminiosTurnos\backend\server.js:545:9)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -4091,
+  syscall: 'listen',
+  address: '::',
+  port: 3001
+}
+
+Node.js v24.11.1
+(node:21204) [DEP0123] DeprecationWarning: Setting the TLS ServerName to an IP address is not permitted by RFC 6066. This will be ignored in a future version.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:9504) [DEP0123] DeprecationWarning: Setting the TLS ServerName to an IP address is not permitted by RFC 6066. This will be ignored in a future version.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:10324) [DEP0123] DeprecationWarning: Setting the TLS ServerName to an IP address is not permitted by RFC 6066. This will be ignored in a future version.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:13852) [DEP0123] DeprecationWarning: Setting the TLS ServerName to an IP address is not permitted by RFC 6066. This will be ignored in a future version.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:14364) [DEP0123] DeprecationWarning: Setting the TLS ServerName to an IP address is not permitted by RFC 6066. This will be ignored in a future version.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:7104) [DEP0123] DeprecationWarning: Setting the TLS ServerName to an IP address is not permitted by RFC 6066. This will be ignored in a future version.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: Invalid object name 'v_estadoPedido_Mostrador'.
+Error en /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error en /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error en /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error en /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error en /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error en /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error en /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error en /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+(node:14836) [DEP0123] DeprecationWarning: Setting the TLS ServerName to an IP address is not permitted by RFC 6066. This will be ignored in a future version.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:11092) [DEP0123] DeprecationWarning: Setting the TLS ServerName to an IP address is not permitted by RFC 6066. This will be ignored in a future version.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:14432) [DEP0123] DeprecationWarning: Setting the TLS ServerName to an IP address is not permitted by RFC 6066. This will be ignored in a future version.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+(node:18536) [DEP0123] DeprecationWarning: Setting the TLS ServerName to an IP address is not permitted by RFC 6066. This will be ignored in a future version.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+Error /api/pedidos/mostrador: The SELECT permission was denied on the object 'sa_pedidos', database 'Aluminios', schema 'dbo'.
+(node:20732) [DEP0123] DeprecationWarning: Setting the TLS ServerName to an IP address is not permitted by RFC 6066. This will be ignored in a future version.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:7924) [DEP0123] DeprecationWarning: Setting the TLS ServerName to an IP address is not permitted by RFC 6066. This will be ignored in a future version.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:15764) [DEP0123] DeprecationWarning: Setting the TLS ServerName to an IP address is not permitted by RFC 6066. This will be ignored in a future version.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:3620) [DEP0123] DeprecationWarning: Setting the TLS ServerName to an IP address is not permitted by RFC 6066. This will be ignored in a future version.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:17664) [DEP0123] DeprecationWarning: Setting the TLS ServerName to an IP address is not permitted by RFC 6066. This will be ignored in a future version.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:2856) [DEP0123] DeprecationWarning: Setting the TLS ServerName to an IP address is not permitted by RFC 6066. This will be ignored in a future version.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+ Error conectando a SQL Server:
+Mensaje: CREATE TABLE permission denied in database 'AluminiosTurnos'.
+Servidor intentado: 10.25.1.215
+(node:6512) [DEP0123] DeprecationWarning: Setting the TLS ServerName to an IP address is not permitted by RFC 6066. This will be ignored in a future version.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+ Error conectando a SQL Server:
+Mensaje: CREATE TABLE permission denied in database 'AluminiosTurnos'.
+Servidor intentado: 10.25.1.215
+(node:5512) [DEP0123] DeprecationWarning: Setting the TLS ServerName to an IP address is not permitted by RFC 6066. This will be ignored in a future version.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+ Error conectando a SQL Server:
+Mensaje: CREATE TABLE permission denied in database 'AluminiosTurnos'.
+Servidor intentado: 10.25.1.215
+(node:20068) [DEP0123] DeprecationWarning: Setting the TLS ServerName to an IP address is not permitted by RFC 6066. This will be ignored in a future version.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+ Error conectando a SQL Server:
+Mensaje: CREATE TABLE permission denied in database 'AluminiosTurnos'.
+Servidor intentado: 10.25.1.215
+(node:13056) [DEP0123] DeprecationWarning: Setting the TLS ServerName to an IP address is not permitted by RFC 6066. This will be ignored in a future version.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+ Error conectando a SQL Server:
+Mensaje: CREATE TABLE permission denied in database 'AluminiosTurnos'.
+Servidor intentado: 10.25.1.215
+(node:14968) [DEP0123] DeprecationWarning: Setting the TLS ServerName to an IP address is not permitted by RFC 6066. This will be ignored in a future version.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+ Error conectando a SQL Server:
+Mensaje: CREATE TABLE permission denied in database 'AluminiosTurnos'.
+Servidor intentado: 10.25.1.215
+(node:18396) [DEP0123] DeprecationWarning: Setting the TLS ServerName to an IP address is not permitted by RFC 6066. This will be ignored in a future version.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+ Error conectando a SQL Server:
+Mensaje: CREATE TABLE permission denied in database 'AluminiosTurnos'.
+Servidor intentado: 10.25.1.215
+(node:15492) [DEP0123] DeprecationWarning: Setting the TLS ServerName to an IP address is not permitted by RFC 6066. This will be ignored in a future version.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+ Error conectando a SQL Server:
+Mensaje: CREATE TABLE permission denied in database 'AluminiosTurnos'.
+Servidor intentado: 10.25.1.215
+(node:22732) [DEP0123] DeprecationWarning: Setting the TLS ServerName to an IP address is not permitted by RFC 6066. This will be ignored in a future version.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+ Error conectando a SQL Server:
+Mensaje: CREATE TABLE permission denied in database 'AluminiosTurnos'.
+Servidor intentado: 10.25.1.215
+(node:14496) [DEP0123] DeprecationWarning: Setting the TLS ServerName to an IP address is not permitted by RFC 6066. This will be ignored in a future version.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+ Error conectando a SQL Server:
+Mensaje: CREATE TABLE permission denied in database 'AluminiosTurnos'.
+Servidor intentado: 10.25.1.215
+(node:7572) [DEP0123] DeprecationWarning: Setting the TLS ServerName to an IP address is not permitted by RFC 6066. This will be ignored in a future version.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+ Error conectando a SQL Server:
+Mensaje: CREATE TABLE permission denied in database 'AluminiosTurnos'.
+Servidor intentado: 10.25.1.215
+(node:18112) [DEP0123] DeprecationWarning: Setting the TLS ServerName to an IP address is not permitted by RFC 6066. This will be ignored in a future version.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+ Error conectando a SQL Server:
+Mensaje: CREATE TABLE permission denied in database 'AluminiosTurnos'.
+Servidor intentado: 10.25.1.215
+(node:22960) [DEP0123] DeprecationWarning: Setting the TLS ServerName to an IP address is not permitted by RFC 6066. This will be ignored in a future version.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+ Error conectando a SQL Server:
+Mensaje: CREATE TABLE permission denied in database 'AluminiosTurnos'.
+Servidor intentado: 10.25.1.215
+(node:13932) [DEP0123] DeprecationWarning: Setting the TLS ServerName to an IP address is not permitted by RFC 6066. This will be ignored in a future version.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+ Error conectando a SQL Server:
+Mensaje: CREATE TABLE permission denied in database 'AluminiosTurnos'.
+Servidor intentado: 10.25.1.215
+(node:21392) [DEP0123] DeprecationWarning: Setting the TLS ServerName to an IP address is not permitted by RFC 6066. This will be ignored in a future version.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+ Error conectando a SQL Server:
+Mensaje: CREATE TABLE permission denied in database 'AluminiosTurnos'.
+Servidor intentado: 10.25.1.215
+(node:348) [DEP0123] DeprecationWarning: Setting the TLS ServerName to an IP address is not permitted by RFC 6066. This will be ignored in a future version.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+ Aviso tabla configuracion: CREATE TABLE permission denied in database 'AluminiosTurnos'.
+Error GET mensaje-display: Invalid object name 'configuracion'.
+Error GET mensaje-display: Invalid object name 'configuracion'.
+Error GET mensaje-display: Invalid object name 'configuracion'.
+Error GET mensaje-display: Invalid object name 'configuracion'.
+Error GET mensaje-display: Invalid object name 'configuracion'.
+Error GET mensaje-display: Invalid object name 'configuracion'.
+Error GET mensaje-display: Invalid object name 'configuracion'.
+Error GET mensaje-display: Invalid object name 'configuracion'.
+Error POST mensaje-display: Invalid object name 'configuracion'.
+Error GET mensaje-display: Invalid object name 'configuracion'.
+Error GET mensaje-display: Invalid object name 'configuracion'.
+Error GET mensaje-display: Invalid object name 'configuracion'.
+Error GET mensaje-display: Invalid object name 'configuracion'.
+Error GET mensaje-display: Invalid object name 'configuracion'.
+Error GET mensaje-display: Invalid object name 'configuracion'.
+Error GET mensaje-display: Invalid object name 'configuracion'.
+Error GET mensaje-display: Invalid object name 'configuracion'.
+Error GET mensaje-display: Invalid object name 'configuracion'.
+Error GET mensaje-display: Invalid object name 'configuracion'.
+Error GET mensaje-display: Invalid object name 'configuracion'.
+Error GET mensaje-display: Invalid object name 'configuracion'.
+Error GET mensaje-display: Invalid object name 'configuracion'.
+Error GET mensaje-display: Invalid object name 'configuracion'.
+Error GET mensaje-display: Invalid object name 'configuracion'.
+Error GET mensaje-display: Invalid object name 'configuracion'.
+Error GET mensaje-display: Invalid object name 'configuracion'.
+Error GET mensaje-display: Invalid object name 'configuracion'.
+Error GET mensaje-display: Invalid object name 'configuracion'.
+Error GET mensaje-display: Invalid object name 'configuracion'.
+Error GET mensaje-display: Invalid object name 'configuracion'.
+Error GET mensaje-display: Invalid object name 'configuracion'.
+Error GET mensaje-display: Invalid object name 'configuracion'.
+Error GET mensaje-display: Invalid object name 'configuracion'.
+Error GET mensaje-display: Invalid object name 'configuracion'.
+Error GET mensaje-display: Invalid object name 'configuracion'.
+Error GET mensaje-display: Invalid object name 'configuracion'.
+Error GET mensaje-display: Invalid object name 'configuracion'.
+Error GET mensaje-display: Invalid object name 'configuracion'.
+Error GET mensaje-display: Invalid object name 'configuracion'.
+Error GET mensaje-display: Invalid object name 'configuracion'.
+Error GET mensaje-display: Invalid object name 'configuracion'.
+(node:19704) [DEP0123] DeprecationWarning: Setting the TLS ServerName to an IP address is not permitted by RFC 6066. This will be ignored in a future version.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+ Aviso tabla frases_display: CREATE TABLE permission denied in database 'AluminiosTurnos'.
+Error GET mensaje-display: Invalid object name 'dbo.frases_display'.
+Error GET mensaje-display: Invalid object name 'dbo.frases_display'.
+Error GET frases-display: Invalid object name 'dbo.frases_display'.
+Error GET mensaje-display: Invalid object name 'dbo.frases_display'.
+Error GET mensaje-display: Invalid object name 'dbo.frases_display'.
+Error GET mensaje-display: Invalid object name 'dbo.frases_display'.
+Error GET mensaje-display: Invalid object name 'dbo.frases_display'.
+Error POST frases-display: Invalid object name 'dbo.frases_display'.
+Error GET mensaje-display: Invalid object name 'dbo.frases_display'.
+Error GET mensaje-display: Invalid object name 'dbo.frases_display'.
+Error GET mensaje-display: Invalid object name 'dbo.frases_display'.
+Error GET mensaje-display: Invalid object name 'dbo.frases_display'.
+Error POST frases-display: Invalid object name 'dbo.frases_display'.
+Error POST frases-display: Invalid object name 'dbo.frases_display'.
+Error POST frases-display: Invalid object name 'dbo.frases_display'.
+Error GET mensaje-display: Invalid object name 'dbo.frases_display'.
+Error GET mensaje-display: Invalid object name 'dbo.frases_display'.
+Error GET mensaje-display: Invalid object name 'dbo.frases_display'.
+Error GET mensaje-display: Invalid object name 'dbo.frases_display'.
+(node:21488) [DEP0123] DeprecationWarning: Setting the TLS ServerName to an IP address is not permitted by RFC 6066. This will be ignored in a future version.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+ Aviso tabla frases_display: CREATE TABLE permission denied in database 'AluminiosTurnos'.
+Error GET mensaje-display: Invalid object name 'dbo.frases_display'.
+(node:6192) [DEP0123] DeprecationWarning: Setting the TLS ServerName to an IP address is not permitted by RFC 6066. This will be ignored in a future version.
+(Use `node --trace-deprecation ...` to show where the warning was created)

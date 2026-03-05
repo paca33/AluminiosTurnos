@@ -1,0 +1,755 @@
+✅ Conectado a SQL Server
+🚀 Servidor corriendo en http://localhost:3001
+📊 Endpoints disponibles:
+   POST   /api/queue-system
+   GET    /api/estadisticas/hoy
+   GET    /api/turnos/periodo
+   GET    /api/vendedores/rendimiento
+   GET    /api/vendedores
+   GET    /api/sesiones/activas
+   GET    /api/logs
+   GET    /api/health
+ Conectado a SQL Server
+ Servidor corriendo en http://localhost:3001
+ Endpoints disponibles:
+   POST   /api/queue-system
+   GET    /api/estadisticas/hoy
+   GET    /api/turnos/periodo
+   GET    /api/vendedores/rendimiento
+   GET    /api/vendedores
+   GET    /api/sesiones/activas
+   GET    /api/logs
+   GET    /api/health
+ Conectado a SQL Server
+ Servidor: 10.25.1.215
+ Base de datos: AluminiosTurnos
+═══════════════════════════════════════════
+ Servidor corriendo en http://localhost:3001
+═══════════════════════════════════════════
+ Endpoints disponibles:
+   POST   /api/auth/login
+   GET    /api/auth/vendedores
+   POST   /api/auth/cambiar-password
+   POST   /api/queue/sacar-turno
+   GET    /api/queue/estado
+   POST   /api/queue/llamar-siguiente
+   POST   /api/queue/posponer
+   POST   /api/queue/finalizar
+   POST   /api/queue-system
+   GET    /api/estadisticas/hoy
+   GET    /api/turnos/periodo
+   GET    /api/vendedores/rendimiento
+   GET    /api/vendedores
+   GET    /api/sesiones/activas
+   GET    /api/logs
+   GET    /api/health
+═══════════════════════════════════════════
+ Conectado a SQL Server
+ Servidor: 10.25.1.215
+ Base de datos: AluminiosTurnos
+ Conectado a SQL Server
+ Servidor: 10.25.1.215
+ Base de datos: AluminiosTurnos
+ Conectado a SQL Server
+ Servidor: 10.25.1.215
+ Base de datos: AluminiosTurnos
+ Conectado a SQL Server
+ Servidor: 10.25.1.215
+ Base de datos: AluminiosTurnos
+ Conectado a SQL Server
+ Servidor: 10.25.1.215
+ Base de datos: AluminiosTurnos
+ Conectado a SQL Server
+ Servidor: 10.25.1.215
+ Base de datos: AluminiosTurnos
+ Conectado a SQL Server
+ Servidor: 10.25.1.215
+ Base de datos: AluminiosTurnos
+ Conectado a SQL Server
+ Servidor: 10.25.1.215
+ Base de datos: AluminiosTurnos
+ Conectado a SQL Server
+ Servidor: 10.25.1.215
+ Base de datos: AluminiosTurnos
+ Conectado a SQL Server
+ Servidor: 10.25.1.215
+ Base de datos: AluminiosTurnos
+ Conectado a SQL Server
+ Servidor: 10.25.1.215
+ Base de datos: AluminiosTurnos
+ Conectado a SQL Server
+ Servidor: 10.25.1.215
+ Base de datos: AluminiosTurnos
+ Conectado a SQL Server
+ Servidor: 10.25.1.215
+ Base de datos: AluminiosTurnos
+ Conectado a SQL Server
+ Servidor: 10.25.1.215
+ Base de datos: AluminiosTurnos
+ Conectado a SQL Server
+ Servidor: 10.25.1.215
+ Base de datos: AluminiosTurnos
+ Conectado a SQL Server
+ Servidor: 10.25.1.215
+ Base de datos: AluminiosTurnos
+ Conectado a SQL Server
+ Servidor: 10.25.1.215
+ Base de datos: AluminiosTurnos
+ Conectado a SQL Server
+ Servidor: 10.25.1.215
+ Base de datos: AluminiosTurnos
+ Conectado a SQL Server
+ Servidor: 10.25.1.215
+ Base de datos: AluminiosTurnos
+═══════════════════════════════════════════
+ Servidor corriendo en http://localhost:3001
+═══════════════════════════════════════════
+ Endpoints disponibles:
+   POST   /api/auth/login
+   GET    /api/auth/vendedores
+   POST   /api/auth/cambiar-password
+   POST   /api/queue/sacar-turno
+   GET    /api/queue/estado
+   POST   /api/queue/llamar-siguiente
+   POST   /api/queue/posponer
+   POST   /api/queue/finalizar
+   POST   /api/queue-system
+   GET    /api/estadisticas/hoy
+   GET    /api/turnos/periodo
+   GET    /api/vendedores/rendimiento
+   GET    /api/vendedores
+   GET    /api/sesiones/activas
+   GET    /api/logs
+   GET    /api/health
+═══════════════════════════════════════════
+ Turno llamado: C-20 por Juan Pérez
+ Turno llamado: S-14 por Juan Pérez
+ Turno llamado: C-21 por Juan Pérez
+ Turno llamado: C-22 por Juan Pérez
+ Turno llamado: S-15 por Juan Pérez
+ Turno generado: C-1
+ Turno generado: S-1
+ Turno generado: C-2
+ Turno generado: S-2
+ Turno llamado: C-23 por Juan Pérez
+ Turno llamado: C-24 por Juan Pérez
+ Turno llamado: C-25 por Juan Pérez
+ Turno llamado: S-16 por Juan Pérez
+ Conectado a SQL Server
+ Servidor: 10.25.1.215
+ Base de datos: AluminiosTurnos
+═══════════════════════════════════════════
+ Servidor corriendo en http://localhost:3001
+═══════════════════════════════════════════
+ Endpoints disponibles:
+   POST   /api/auth/login
+   GET    /api/auth/vendedores
+   POST   /api/auth/cambiar-password
+   POST   /api/auth/crear-vendedor
+   POST   /api/queue/sacar-turno
+   GET    /api/queue/estado
+   POST   /api/queue/llamar-siguiente
+   POST   /api/queue/posponer
+   POST   /api/queue/finalizar
+   POST   /api/queue-system
+   GET    /api/estadisticas/hoy
+   GET    /api/turnos/periodo
+   GET    /api/vendedores/rendimiento
+   GET    /api/vendedores
+   GET    /api/sesiones/activas
+   GET    /api/logs
+   GET    /api/health
+═══════════════════════════════════════════
+ Conectado a SQL Server
+ Servidor: 10.25.1.215
+ Base de datos: AluminiosTurnos
+═══════════════════════════════════════════
+ Servidor corriendo en http://localhost:3001
+═══════════════════════════════════════════
+ Endpoints disponibles:
+   POST   /api/auth/login
+   GET    /api/auth/vendedores
+   POST   /api/auth/cambiar-password
+   POST   /api/auth/crear-vendedor
+   POST   /api/queue/sacar-turno
+   GET    /api/queue/estado
+   POST   /api/queue/llamar-siguiente
+   POST   /api/queue/posponer
+   POST   /api/queue/finalizar
+   POST   /api/queue-system
+   GET    /api/estadisticas/hoy
+   GET    /api/turnos/periodo
+   GET    /api/vendedores/rendimiento
+   GET    /api/vendedores
+   GET    /api/sesiones/activas
+   GET    /api/logs
+   GET    /api/health
+═══════════════════════════════════════════
+ Conectado a SQL Server
+ Servidor: 10.25.1.215
+ Base de datos: AluminiosTurnos
+═══════════════════════════════════════════
+ Servidor corriendo en http://localhost:3001
+═══════════════════════════════════════════
+ Endpoints disponibles:
+   POST   /api/auth/login
+   GET    /api/auth/vendedores
+   POST   /api/auth/cambiar-password
+   POST   /api/auth/crear-vendedor
+   POST   /api/queue/sacar-turno
+   GET    /api/queue/estado
+   POST   /api/queue/llamar-siguiente
+   POST   /api/queue/posponer
+   POST   /api/queue/finalizar
+   POST   /api/queue-system
+   GET    /api/estadisticas/hoy
+   GET    /api/turnos/periodo
+   GET    /api/vendedores/rendimiento
+   GET    /api/vendedores
+   GET    /api/sesiones/activas
+   GET    /api/logs
+   GET    /api/health
+═══════════════════════════════════════════
+ Conectado a SQL Server
+ Servidor: 10.25.1.215
+ Base de datos: AluminiosTurnos
+═══════════════════════════════════════════
+ Servidor corriendo en http://localhost:3001
+═══════════════════════════════════════════
+ Endpoints disponibles:
+   POST   /api/auth/login
+   GET    /api/auth/vendedores
+   POST   /api/auth/cambiar-password
+   POST   /api/auth/crear-vendedor
+   POST   /api/queue/sacar-turno
+   GET    /api/queue/estado
+   POST   /api/queue/llamar-siguiente
+   POST   /api/queue/posponer
+   POST   /api/queue/finalizar
+   POST   /api/queue-system
+   GET    /api/estadisticas/hoy
+   GET    /api/turnos/periodo
+   GET    /api/vendedores/rendimiento
+   GET    /api/vendedores
+   GET    /api/sesiones/activas
+   GET    /api/logs
+   GET    /api/health
+═══════════════════════════════════════════
+✔ Vendedor creado: pcabrera
+✔ Vendedor creado: lmontes
+✔ Vendedor creado: abarboza
+✔ Vendedor creado: hvarona
+✔ Vendedor creado: aolivera
+✔ Contadores reseteados - 26/2/2026
+ Turno llamado: C-1 por Pablo Cabrera
+ Turno llamado: S-1 por Pablo Cabrera
+ Turno llamado: C-2 por Pablo Cabrera
+ Turno llamado: S-2 por Pablo Cabrera
+ Turno generado: C-1
+ Turno generado: C-2
+ Turno generado: S-1
+ Turno generado: S-2
+ Turno llamado: S-1 por Pablo Cabrera
+ Turno llamado: C-1 por Pablo Cabrera
+ Turno llamado: S-2 por Pablo Cabrera
+ Turno llamado: C-2 por Pablo Cabrera
+ Turno generado: C-3
+ Turno generado: C-4
+ Turno generado: C-5
+ Turno generado: C-6
+ Turno generado: C-7
+ Turno generado: C-8
+ Turno generado: C-9
+ Turno generado: C-10
+ Turno generado: S-3
+ Turno generado: S-4
+ Turno generado: S-5
+ Turno generado: S-6
+ Turno generado: S-7
+ Turno generado: S-8
+ Turno generado: S-9
+ Turno generado: S-10
+ Turno llamado: C-3 por Pablo Cabrera
+ Turno llamado: S-3 por Pablo Cabrera
+ Turno llamado: C-4 por Pablo Cabrera
+ Turno llamado: C-5 por Pablo Cabrera
+ Turno llamado: S-4 por Pablo Cabrera
+ Turno llamado: C-6 por Pablo Cabrera
+ Turno llamado: S-5 por Pablo Cabrera
+ Turno llamado: C-7 por Pablo Cabrera
+ Turno llamado: S-6 por Pablo Cabrera
+ Turno llamado: S-7 por Pablo Cabrera
+✔ Contadores reseteados - 27/2/2026
+✔ Contadores reseteados - 28/2/2026
+✔ Contadores reseteados - 1/3/2026
+✔ Contadores reseteados - 2/3/2026
+ Turno generado: C-1
+ Turno generado: S-1
+ Turno generado: C-2
+ Turno generado: S-2
+ Turno generado: C-3
+ Turno generado: S-3
+ Turno generado: C-4
+ Turno llamado: C-8 por Pablo Cabrera
+ Turno llamado: S-8 por Pablo Cabrera
+ Turno llamado: C-9 por Pablo Cabrera
+ Turno llamado: S-9 por Pablo Cabrera
+ Turno llamado: C-10 por Pablo Cabrera
+ Turno pospuesto por Pablo Cabrera
+ Turno llamado: C-1 por Pablo Cabrera
+✔ Contadores reseteados - 3/3/2026
+ Conectado a SQL Server
+ Servidor: 10.25.1.215
+ Base de datos: AluminiosTurnos
+═══════════════════════════════════════════
+ Servidor corriendo en http://localhost:3001
+═══════════════════════════════════════════
+ Endpoints disponibles:
+   POST   /api/auth/login
+   GET    /api/auth/vendedores
+   POST   /api/auth/cambiar-password
+   POST   /api/auth/crear-vendedor
+   POST   /api/queue/sacar-turno
+   GET    /api/queue/estado
+   POST   /api/queue/llamar-siguiente
+   POST   /api/queue/posponer
+   POST   /api/queue/finalizar
+   POST   /api/queue-system
+   GET    /api/estadisticas/hoy
+   GET    /api/turnos/periodo
+   GET    /api/vendedores/rendimiento
+   GET    /api/vendedores
+   GET    /api/sesiones/activas
+   GET    /api/logs
+   GET    /api/pedidos/mostrador
+   GET    /api/health
+═══════════════════════════════════════════
+ Turno generado: C-1
+ Turno generado: S-1
+ Turno generado: C-2
+ Turno generado: S-2
+ Turno generado: C-3
+ Turno generado: S-3
+ Turno llamado: C-2 por Pablo Cabrera
+ Turno llamado: S-10 por Pablo Cabrera
+ Turno llamado: S-1 por Pablo Cabrera
+ Turno llamado: C-3 por Pablo Cabrera
+ Turno llamado: S-2 por Pablo Cabrera
+ Turno llamado: C-4 por Pablo Cabrera
+ Conectado a SQL Server
+ Servidor: 10.25.1.215
+ Base de datos: AluminiosTurnos
+═══════════════════════════════════════════
+ Servidor corriendo en http://localhost:3001
+═══════════════════════════════════════════
+ Endpoints disponibles:
+   POST   /api/auth/login
+   GET    /api/auth/vendedores
+   POST   /api/auth/cambiar-password
+   POST   /api/auth/crear-vendedor
+   POST   /api/queue/sacar-turno
+   GET    /api/queue/estado
+   POST   /api/queue/llamar-siguiente
+   POST   /api/queue/posponer
+   POST   /api/queue/finalizar
+   POST   /api/queue-system
+   GET    /api/estadisticas/hoy
+   GET    /api/turnos/periodo
+   GET    /api/vendedores/rendimiento
+   GET    /api/vendedores
+   GET    /api/sesiones/activas
+   GET    /api/logs
+   GET    /api/health
+═══════════════════════════════════════════
+ Conectado a SQL Server
+ Servidor: 10.25.1.215
+ Base de datos: AluminiosTurnos
+═══════════════════════════════════════════
+ Servidor corriendo en http://localhost:3001
+═══════════════════════════════════════════
+ Endpoints disponibles:
+   POST   /api/auth/login
+   GET    /api/auth/vendedores
+   POST   /api/auth/cambiar-password
+   POST   /api/auth/crear-vendedor
+   POST   /api/queue/sacar-turno
+   GET    /api/queue/estado
+   POST   /api/queue/llamar-siguiente
+   POST   /api/queue/posponer
+   POST   /api/queue/finalizar
+   POST   /api/queue-system
+   GET    /api/estadisticas/hoy
+   GET    /api/turnos/periodo
+   GET    /api/vendedores/rendimiento
+   GET    /api/vendedores
+   GET    /api/sesiones/activas
+   GET    /api/logs
+   GET    /api/health
+═══════════════════════════════════════════
+ Conectado a SQL Server
+ Servidor: 10.25.1.215
+ Base de datos: AluminiosTurnos
+═══════════════════════════════════════════
+ Servidor corriendo en http://localhost:3001
+═══════════════════════════════════════════
+ Endpoints disponibles:
+   POST   /api/auth/login
+   GET    /api/auth/vendedores
+   POST   /api/auth/cambiar-password
+   POST   /api/auth/crear-vendedor
+   POST   /api/queue/sacar-turno
+   GET    /api/queue/estado
+   POST   /api/queue/llamar-siguiente
+   POST   /api/queue/posponer
+   POST   /api/queue/finalizar
+   POST   /api/queue-system
+   GET    /api/estadisticas/hoy
+   GET    /api/turnos/periodo
+   GET    /api/vendedores/rendimiento
+   GET    /api/vendedores
+   GET    /api/sesiones/activas
+   GET    /api/logs
+   GET    /api/health
+═══════════════════════════════════════════
+ Conectado a SQL Server
+ Servidor: 10.25.1.215
+ Base de datos: AluminiosTurnos
+═══════════════════════════════════════════
+ Servidor corriendo en http://localhost:3001
+═══════════════════════════════════════════
+ Endpoints disponibles:
+   POST   /api/auth/login
+   GET    /api/auth/vendedores
+   POST   /api/auth/cambiar-password
+   POST   /api/auth/crear-vendedor
+   POST   /api/queue/sacar-turno
+   GET    /api/queue/estado
+   POST   /api/queue/llamar-siguiente
+   POST   /api/queue/posponer
+   POST   /api/queue/finalizar
+   POST   /api/queue-system
+   GET    /api/estadisticas/hoy
+   GET    /api/turnos/periodo
+   GET    /api/vendedores/rendimiento
+   GET    /api/vendedores
+   GET    /api/sesiones/activas
+   GET    /api/logs
+   GET    /api/health
+═══════════════════════════════════════════
+ Conectado a SQL Server
+ Servidor: 10.25.1.215
+ Base de datos: AluminiosTurnos
+═══════════════════════════════════════════
+ Servidor corriendo en http://localhost:3001
+═══════════════════════════════════════════
+ Endpoints disponibles:
+   POST   /api/auth/login
+   GET    /api/auth/vendedores
+   POST   /api/auth/cambiar-password
+   POST   /api/auth/crear-vendedor
+   POST   /api/queue/sacar-turno
+   GET    /api/queue/estado
+   POST   /api/queue/llamar-siguiente
+   POST   /api/queue/posponer
+   POST   /api/queue/finalizar
+   POST   /api/queue-system
+   GET    /api/estadisticas/hoy
+   GET    /api/turnos/periodo
+   GET    /api/vendedores/rendimiento
+   GET    /api/vendedores
+   GET    /api/sesiones/activas
+   GET    /api/logs
+   GET    /api/health
+═══════════════════════════════════════════
+ Conectado a SQL Server
+ Servidor: 10.25.1.215
+ Base de datos: AluminiosTurnos
+═══════════════════════════════════════════
+ Servidor corriendo en http://localhost:3001
+═══════════════════════════════════════════
+ Endpoints disponibles:
+   POST   /api/auth/login
+   GET    /api/auth/vendedores
+   POST   /api/auth/cambiar-password
+   POST   /api/auth/crear-vendedor
+   POST   /api/queue/sacar-turno
+   GET    /api/queue/estado
+   POST   /api/queue/llamar-siguiente
+   POST   /api/queue/posponer
+   POST   /api/queue/finalizar
+   POST   /api/queue-system
+   GET    /api/estadisticas/hoy
+   GET    /api/turnos/periodo
+   GET    /api/vendedores/rendimiento
+   GET    /api/vendedores
+   GET    /api/sesiones/activas
+   GET    /api/logs
+   GET    /api/health
+═══════════════════════════════════════════
+ Conectado a SQL Server
+ Servidor: 10.25.1.215
+ Base de datos: AluminiosTurnos
+═══════════════════════════════════════════
+ Servidor corriendo en http://localhost:3001
+═══════════════════════════════════════════
+ Endpoints disponibles:
+   POST   /api/auth/login
+   GET    /api/auth/vendedores
+   POST   /api/auth/cambiar-password
+   POST   /api/auth/crear-vendedor
+   POST   /api/queue/sacar-turno
+   GET    /api/queue/estado
+   POST   /api/queue/llamar-siguiente
+   POST   /api/queue/posponer
+   POST   /api/queue/finalizar
+   POST   /api/queue-system
+   GET    /api/estadisticas/hoy
+   GET    /api/turnos/periodo
+   GET    /api/vendedores/rendimiento
+   GET    /api/vendedores
+   GET    /api/sesiones/activas
+   GET    /api/logs
+   GET    /api/health
+═══════════════════════════════════════════
+ Conectado a SQL Server
+ Servidor: 10.25.1.215
+ Base de datos: AluminiosTurnos
+═══════════════════════════════════════════
+ Servidor corriendo en http://localhost:3001
+═══════════════════════════════════════════
+ Endpoints disponibles:
+   POST   /api/auth/login
+   GET    /api/auth/vendedores
+   POST   /api/auth/cambiar-password
+   POST   /api/auth/crear-vendedor
+   POST   /api/queue/sacar-turno
+   GET    /api/queue/estado
+   POST   /api/queue/llamar-siguiente
+   POST   /api/queue/posponer
+   POST   /api/queue/finalizar
+   POST   /api/queue-system
+   GET    /api/estadisticas/hoy
+   GET    /api/turnos/periodo
+   GET    /api/vendedores/rendimiento
+   GET    /api/vendedores
+   GET    /api/sesiones/activas
+   GET    /api/logs
+   GET    /api/health
+═══════════════════════════════════════════
+ Turno llamado: C-10 por Luz Montes
+ Turno llamado: S-3 por Luz Montes
+ Turno llamado: C-1 por Luz Montes
+ Turno llamado: S-1 por Luz Montes
+ Turno llamado: C-2 por Luz Montes
+ Turno llamado: C-3 por Luz Montes
+ Turno llamado: S-2 por Luz Montes
+ Turno llamado: S-3 por Luz Montes
+ Turno generado: C-4
+ Turno generado: S-4
+ Turno generado: C-5
+ Turno generado: S-5
+ Turno generado: C-6
+ Turno generado: S-6
+ Turno generado: C-7
+ Turno generado: C-8
+ Turno generado: S-7
+ Turno generado: S-8
+ Turno generado: C-9
+ Turno generado: C-10
+ Turno llamado: C-4 por Pablo Cabrera
+ Turno llamado: S-4 por Pablo Cabrera
+ Turno llamado: C-5 por Luz Montes
+ Turno llamado: S-5 por Pablo Cabrera
+ Conectado a SQL Server
+ Servidor: 10.25.1.215
+ Base de datos: AluminiosTurnos
+═══════════════════════════════════════════
+ Servidor corriendo en http://localhost:3001
+═══════════════════════════════════════════
+ Endpoints disponibles:
+   POST   /api/auth/login
+   GET    /api/auth/vendedores
+   POST   /api/auth/cambiar-password
+   POST   /api/auth/crear-vendedor
+   POST   /api/queue/sacar-turno
+   GET    /api/queue/estado
+   POST   /api/queue/llamar-siguiente
+   POST   /api/queue/posponer
+   POST   /api/queue/finalizar
+   POST   /api/queue-system
+   GET    /api/estadisticas/hoy
+   GET    /api/turnos/periodo
+   GET    /api/vendedores/rendimiento
+   GET    /api/vendedores
+   GET    /api/sesiones/activas
+   GET    /api/logs
+   GET    /api/health
+═══════════════════════════════════════════
+Mensaje display actualizado: { texto: 'La mejor Jefa de VD es Majo!!', activo: true }
+Mensaje display actualizado: {
+  texto: 'Aprovecha la oferta de siliconas!! con 15% de descuento en compras mayores a 5 cajas!',
+  activo: true
+}
+Mensaje display actualizado: {
+  texto: 'La mejor Jefa de VD es Majo Saravia!!\nLo dice Stefano!!',
+  activo: true
+}
+ Conectado a SQL Server
+ Servidor: 10.25.1.215
+ Base de datos: AluminiosTurnos
+ Conectado a SQL Server
+ Servidor: 10.25.1.215
+ Base de datos: AluminiosTurnos
+ Conectado a SQL Server
+ Servidor: 10.25.1.215
+ Base de datos: AluminiosTurnos
+ Conectado a SQL Server
+ Servidor: 10.25.1.215
+ Base de datos: AluminiosTurnos
+ Conectado a SQL Server
+ Servidor: 10.25.1.215
+ Base de datos: AluminiosTurnos
+ Conectado a SQL Server
+ Servidor: 10.25.1.215
+ Base de datos: AluminiosTurnos
+ Conectado a SQL Server
+ Servidor: 10.25.1.215
+ Base de datos: AluminiosTurnos
+ Conectado a SQL Server
+ Servidor: 10.25.1.215
+ Base de datos: AluminiosTurnos
+ Conectado a SQL Server
+ Servidor: 10.25.1.215
+ Base de datos: AluminiosTurnos
+ Conectado a SQL Server
+ Servidor: 10.25.1.215
+ Base de datos: AluminiosTurnos
+ Conectado a SQL Server
+ Servidor: 10.25.1.215
+ Base de datos: AluminiosTurnos
+ Conectado a SQL Server
+ Servidor: 10.25.1.215
+ Base de datos: AluminiosTurnos
+ Conectado a SQL Server
+ Servidor: 10.25.1.215
+ Base de datos: AluminiosTurnos
+ Conectado a SQL Server
+ Servidor: 10.25.1.215
+ Base de datos: AluminiosTurnos
+ Conectado a SQL Server
+ Servidor: 10.25.1.215
+ Base de datos: AluminiosTurnos
+ Conectado a SQL Server
+ Servidor: 10.25.1.215
+ Base de datos: AluminiosTurnos
+═══════════════════════════════════════════
+ Servidor corriendo en http://localhost:3001
+═══════════════════════════════════════════
+ Endpoints disponibles:
+   POST   /api/auth/login
+   GET    /api/auth/vendedores
+   POST   /api/auth/cambiar-password
+   POST   /api/auth/crear-vendedor
+   POST   /api/queue/sacar-turno
+   GET    /api/queue/estado
+   POST   /api/queue/llamar-siguiente
+   POST   /api/queue/posponer
+   POST   /api/queue/finalizar
+   POST   /api/queue-system
+   GET    /api/estadisticas/hoy
+   GET    /api/turnos/periodo
+   GET    /api/vendedores/rendimiento
+   GET    /api/vendedores
+   GET    /api/sesiones/activas
+   GET    /api/logs
+   GET    /api/health
+═══════════════════════════════════════════
+ Turno generado: C-11
+ Turno generado: S-9
+ Turno generado: C-12
+ Turno generado: S-10
+ Turno generado: C-13
+ Turno generado: C-14
+ Turno generado: S-11
+ Turno generado: S-12
+ Turno generado: C-15
+ Turno generado: C-16
+ Turno generado: S-13
+ Conectado a SQL Server
+ Servidor: 10.25.1.215
+ Base de datos: AluminiosTurnos
+═══════════════════════════════════════════
+ Servidor corriendo en http://localhost:3001
+═══════════════════════════════════════════
+ Endpoints disponibles:
+   POST   /api/auth/login
+   GET    /api/auth/vendedores
+   POST   /api/auth/cambiar-password
+   POST   /api/auth/crear-vendedor
+   POST   /api/queue/sacar-turno
+   GET    /api/queue/estado
+   POST   /api/queue/llamar-siguiente
+   POST   /api/queue/posponer
+   POST   /api/queue/finalizar
+   POST   /api/queue-system
+   GET    /api/estadisticas/hoy
+   GET    /api/turnos/periodo
+   GET    /api/vendedores/rendimiento
+   GET    /api/vendedores
+   GET    /api/sesiones/activas
+   GET    /api/logs
+   GET    /api/health
+═══════════════════════════════════════════
+ Conectado a SQL Server
+ Servidor: 10.25.1.215
+ Base de datos: AluminiosTurnos
+═══════════════════════════════════════════
+ Servidor corriendo en http://localhost:3001
+═══════════════════════════════════════════
+ Endpoints disponibles:
+   POST   /api/auth/login
+   GET    /api/auth/vendedores
+   POST   /api/auth/cambiar-password
+   POST   /api/auth/crear-vendedor
+   POST   /api/queue/sacar-turno
+   GET    /api/queue/estado
+   POST   /api/queue/llamar-siguiente
+   POST   /api/queue/posponer
+   POST   /api/queue/finalizar
+   POST   /api/queue-system
+   GET    /api/estadisticas/hoy
+   GET    /api/turnos/periodo
+   GET    /api/vendedores/rendimiento
+   GET    /api/vendedores
+   GET    /api/sesiones/activas
+   GET    /api/logs
+   GET    /api/health
+═══════════════════════════════════════════
+✔ Contadores reseteados - 4/3/2026
+ Conectado a SQL Server
+ Servidor: 10.25.1.215
+ Base de datos: AluminiosTurnos
+ Tabla frases_display lista
+═══════════════════════════════════════════
+ Servidor corriendo en http://localhost:3001
+═══════════════════════════════════════════
+ Endpoints disponibles:
+   POST   /api/auth/login
+   GET    /api/auth/vendedores
+   POST   /api/auth/cambiar-password
+   POST   /api/auth/crear-vendedor
+   POST   /api/queue/sacar-turno
+   GET    /api/queue/estado
+   POST   /api/queue/llamar-siguiente
+   POST   /api/queue/posponer
+   POST   /api/queue/finalizar
+   POST   /api/queue-system
+   GET    /api/estadisticas/hoy
+   GET    /api/turnos/periodo
+   GET    /api/vendedores/rendimiento
+   GET    /api/vendedores
+   GET    /api/sesiones/activas
+   GET    /api/logs
+   GET    /api/health
+═══════════════════════════════════════════
+✔ Contadores reseteados - 5/3/2026
