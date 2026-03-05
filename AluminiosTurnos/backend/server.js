@@ -3,7 +3,36 @@ const sql = require('mssql');
 const cors = require('cors');
 const bodyParser = require('body-parser');
 const cron = require('node-cron');
+const jwt = require('jsonwebtoken');
 require('dotenv').config();
+
+const JWT_SECRET = process.env.JWT_SECRET || 'aluminios_turnos_secret_2024';
+
+// ============================================
+// MIDDLEWARES DE AUTENTICACIÓN Y ROL
+// ============================================
+
+const authenticateToken = (req, res, next) => {
+    const authHeader = req.headers['authorization'];
+    const token = authHeader && authHeader.split(' ')[1];
+    if (!token) {
+        return res.status(401).json({ success: false, message: 'Token de autenticación requerido' });
+    }
+    jwt.verify(token, JWT_SECRET, (err, user) => {
+        if (err) {
+            return res.status(403).json({ success: false, message: 'Token inválido o expirado. Por favor, vuelva a iniciar sesión.' });
+        }
+        req.user = user;
+        next();
+    });
+};
+
+const requireAdmin = (req, res, next) => {
+    if (!req.user || req.user.rol !== 'admin') {
+        return res.status(403).json({ success: false, message: 'Acceso denegado: se requiere rol de administrador' });
+    }
+    next();
+};
 
 const app = express();
 const PORT = process.env.PORT || 3001;
@@ -122,15 +151,27 @@ app.post('/api/auth/login', async (req, res) => {
             .input('timestamp_iso', sql.VarChar(50), new Date().toISOString())
             .execute('sp_registrar_turno');
 
+        const token = jwt.sign(
+            {
+                id: vendedor.id,
+                usuario: vendedor.usuario,
+                nombre: vendedor.nombre,
+                rol: vendedor.rol || 'vendedor'
+            },
+            JWT_SECRET,
+            { expiresIn: '8h' }
+        );
+
         res.json({
             success: true,
             message: 'Login exitoso',
+            token,
             vendedor: {
                 id: vendedor.id,
                 nombre: vendedor.nombre,
                 usuario: vendedor.usuario,
                 email: vendedor.email,
-                rol: vendedor.rol
+                rol: vendedor.rol || 'vendedor'
             }
         });
 
@@ -201,7 +242,7 @@ app.post('/api/auth/cambiar-password', async (req, res) => {
 // NUEVO ENDPOINT: CREAR VENDEDOR
 // ============================================
 
-app.post('/api/auth/crear-vendedor', async (req, res) => {
+app.post('/api/auth/crear-vendedor', authenticateToken, requireAdmin, async (req, res) => {
     try {
         const { nombre, usuario, password, email, rol } = req.body;
 
@@ -645,7 +686,7 @@ app.get('/api/frases-display', async (req, res) => {
 });
 
 // POST crear nueva frase
-app.post('/api/frases-display', async (req, res) => {
+app.post('/api/frases-display', authenticateToken, requireAdmin, async (req, res) => {
     try {
         const { texto } = req.body;
         if (!texto || !texto.trim()) {
@@ -662,7 +703,7 @@ app.post('/api/frases-display', async (req, res) => {
 });
 
 // PUT activar una frase (desactiva todas las demás)
-app.put('/api/frases-display/:id/activar', async (req, res) => {
+app.put('/api/frases-display/:id/activar', authenticateToken, requireAdmin, async (req, res) => {
     try {
         const { id } = req.params;
         await pool.request().query('UPDATE dbo.frases_display SET activa = 0');
@@ -677,7 +718,7 @@ app.put('/api/frases-display/:id/activar', async (req, res) => {
 });
 
 // PUT desactivar todas (apagar el mensaje)
-app.put('/api/frases-display/desactivar', async (req, res) => {
+app.put('/api/frases-display/desactivar', authenticateToken, requireAdmin, async (req, res) => {
     try {
         await pool.request().query('UPDATE dbo.frases_display SET activa = 0');
         res.json({ success: true });
@@ -688,7 +729,7 @@ app.put('/api/frases-display/desactivar', async (req, res) => {
 });
 
 // DELETE eliminar frase
-app.delete('/api/frases-display/:id', async (req, res) => {
+app.delete('/api/frases-display/:id', authenticateToken, requireAdmin, async (req, res) => {
     try {
         const { id } = req.params;
         await pool.request()

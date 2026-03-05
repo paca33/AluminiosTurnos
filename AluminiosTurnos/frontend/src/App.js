@@ -55,7 +55,7 @@ const LoginView = ({ usuario, password, setUsuario, setPassword, handleLogin, lo
         <svg className="icon-large" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M11 16l-4-4m0 0l4-4m-4 4h14m-5 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h7a3 3 0 013 3v1" />
         </svg>
-        <h2 className="login-title">Acceso Vendedor</h2>
+        <h2 className="login-title">Iniciar Sesión</h2>
         <p className="login-subtitle">Ingrese sus credenciales</p>
       </div>
       <div>
@@ -396,10 +396,7 @@ const DisplayView = ({ numeroActual, queueWithAccount, queueWithoutAccount, call
   );
 };
 
-const AdminView = ({ navigateTo }) => {
-  const [adminAuth, setAdminAuth] = useState(false);
-  const [adminPass, setAdminPass] = useState('');
-  const [adminPassError, setAdminPassError] = useState('');
+const AdminView = ({ loggedInVendor, handleLogout, navigateTo }) => {
   const [form, setForm] = useState({ nombre: '', usuario: '', password: '', email: '', rol: 'vendedor' });
   const [adminError, setAdminError] = useState('');
   const [adminSuccess, setAdminSuccess] = useState('');
@@ -407,6 +404,12 @@ const AdminView = ({ navigateTo }) => {
   const [frases, setFrases] = useState([]);
   const [nuevaFrase, setNuevaFrase] = useState('');
   const [frasesMsg, setFrasesMsg] = useState('');
+
+  // Helper para obtener headers con token JWT
+  const authHeaders = () => ({
+    'Content-Type': 'application/json',
+    'Authorization': `Bearer ${sessionStorage.getItem('auth_token')}`
+  });
 
   const cargarFrases = async () => {
     try {
@@ -422,41 +425,35 @@ const AdminView = ({ navigateTo }) => {
     if (!nuevaFrase.trim()) return;
     try {
       const r = await fetch(API_URL + '/api/frases-display', {
-        method: 'POST', headers: {'Content-Type':'application/json'},
+        method: 'POST', headers: authHeaders(),
         body: JSON.stringify({ texto: nuevaFrase.trim() })
       });
       const d = await r.json();
       if (d.success) { setNuevaFrase(''); cargarFrases(); setFrasesMsg('Frase agregada'); }
-      else setFrasesMsg(d.error || 'Error');
+      else setFrasesMsg(d.error || d.message || 'Error');
     } catch(e) { setFrasesMsg('Error de conexion'); }
     setTimeout(() => setFrasesMsg(''), 2500);
   };
 
   const activarFrase = async (id) => {
     try {
-      await fetch(API_URL + '/api/frases-display/' + id + '/activar', { method: 'PUT' });
+      await fetch(API_URL + '/api/frases-display/' + id + '/activar', { method: 'PUT', headers: authHeaders() });
       cargarFrases();
     } catch(e) {}
   };
 
   const desactivarTodas = async () => {
     try {
-      await fetch(API_URL + '/api/frases-display/desactivar', { method: 'PUT' });
+      await fetch(API_URL + '/api/frases-display/desactivar', { method: 'PUT', headers: authHeaders() });
       cargarFrases();
     } catch(e) {}
   };
 
   const eliminarFrase = async (id) => {
     try {
-      await fetch(API_URL + '/api/frases-display/' + id, { method: 'DELETE' });
+      await fetch(API_URL + '/api/frases-display/' + id, { method: 'DELETE', headers: authHeaders() });
       cargarFrases();
     } catch(e) {}
-  };
-
-  const handleAdminLogin = (e) => {
-    e.preventDefault();
-    if (adminPass === 'S1st3m4s') { setAdminAuth(true); setAdminPassError(''); }
-    else { setAdminPassError('Contraseña incorrecta'); }
   };
 
   const handleChange = (e) => {
@@ -473,55 +470,46 @@ const AdminView = ({ navigateTo }) => {
     setLoading(true);
     try {
       const response = await fetch(`${API_URL}/api/auth/crear-vendedor`, {
-        method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(form)
+        method: 'POST', headers: authHeaders(), body: JSON.stringify(form)
       });
       const data = await response.json();
       if (data.success) {
-        setAdminSuccess(`✔ Vendedor "${form.usuario}" creado exitosamente`);
+        setAdminSuccess(`✔ Usuario "${form.usuario}" creado exitosamente (rol: ${form.rol})`);
         setForm({ nombre: '', usuario: '', password: '', email: '', rol: 'vendedor' });
-      } else { setAdminError(data.message || 'Error al crear el vendedor'); }
+      } else { setAdminError(data.message || 'Error al crear el usuario'); }
     } catch (err) { setAdminError('Error de conexión con el servidor'); }
     finally { setLoading(false); }
   };
 
-  if (!adminAuth) {
-    return (
-      <div className="view-container view-login">
-        <div className="card card-login" style={{ maxWidth: '28rem' }}>
-          <Header />
-          <div className="login-box">
-            <svg className="icon-large" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
-            </svg>
-            <h2 className="login-title">Área Restringida</h2>
-            <p className="login-subtitle">Ingrese la contraseña de administrador</p>
-          </div>
-          <div>
-            <input type="password" value={adminPass} onChange={(e) => { setAdminPass(e.target.value); setAdminPassError(''); }} onKeyPress={(e) => e.key === 'Enter' && handleAdminLogin(e)} placeholder="Contraseña" className="input-text" autoFocus />
-            {adminPassError && <div className="error-message">{adminPassError}</div>}
-            <button onClick={handleAdminLogin} className="btn btn-primary btn-large">Ingresar</button>
-            <button onClick={() => navigateTo('/')} className="btn btn-secondary btn-large" style={{ marginTop: '0.75rem' }}>Volver</button>
-          </div>
-        </div>
-      </div>
-    );
-  }
-
   return (
     <div className="view-container view-login">
       <div className="card card-login" style={{ maxWidth: '32rem' }}>
-        <Header />
+        {/* Header con info del admin y botón logout */}
+        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '1rem', padding: '0.75rem 1rem', background: '#f1f5f9', borderRadius: '0.5rem', border: '1px solid #e2e8f0' }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
+            <img src="/logo.png" alt="Aluminios" style={{ height: '36px', objectFit: 'contain' }} />
+            <div>
+              <div style={{ fontSize: '0.8rem', fontWeight: 700, color: '#1e293b' }}>{loggedInVendor?.nombre}</div>
+              <div style={{ fontSize: '0.7rem', color: '#64748b' }}>@{loggedInVendor?.usuario}</div>
+            </div>
+          </div>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+            <span style={{ background: '#7c3aed', color: '#fff', fontSize: '0.7rem', fontWeight: 700, padding: '2px 10px', borderRadius: 20, textTransform: 'uppercase', letterSpacing: 0.5 }}>Admin</span>
+            <button onClick={handleLogout} className="btn btn-secondary btn-small">Salir</button>
+          </div>
+        </div>
+
         <div className="login-box">
           <svg className="icon-large" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M18 9v3m0 0v3m0-3h3m-3 0h-3m-2-5a4 4 0 11-8 0 4 4 0 018 0zM3 20a6 6 0 0112 0v1H3v-1z" />
           </svg>
-          <h2 className="login-title">Alta de Vendedor</h2>
-          <p className="login-subtitle">Registrar nuevo usuario</p>
+          <h2 className="login-title">Panel Administrador</h2>
+          <p className="login-subtitle">Gestión de usuarios y configuración</p>
         </div>
 
+        {/* Mensajes Display */}
         <div style={{background:'#f8fafc',border:'1px solid #e2e8f0',borderRadius:10,padding:'1rem 1.25rem',marginBottom:'1rem'}}>
           <div style={{fontSize:'0.875rem',fontWeight:700,color:'#1e293b',marginBottom:'0.75rem'}}>Mensajes en /Display</div>
-
           <div style={{display:'flex',gap:8,marginBottom:'0.75rem'}}>
             <input
               type="text" value={nuevaFrase} onChange={e => setNuevaFrase(e.target.value)}
@@ -531,9 +519,7 @@ const AdminView = ({ navigateTo }) => {
             />
             <button onClick={agregarFrase} className="btn btn-primary btn-small" style={{padding:'6px 16px',whiteSpace:'nowrap'}}>Agregar</button>
           </div>
-
           {frasesMsg && <div style={{fontSize:'0.8rem',color:'#16a34a',fontWeight:600,marginBottom:'0.5rem'}}>{frasesMsg}</div>}
-
           {frases.length === 0 ? (
             <div style={{fontSize:'0.8rem',color:'#94a3b8',textAlign:'center',padding:'12px 0'}}>Sin frases guardadas</div>
           ) : (
@@ -553,13 +539,14 @@ const AdminView = ({ navigateTo }) => {
               ))}
             </div>
           )}
-
           <div style={{fontSize:'0.75rem',color:'#94a3b8',marginTop:'0.5rem'}}>
             Solo una frase puede estar activa a la vez. La frase activa se muestra en /Display.
           </div>
         </div>
 
+        {/* Crear usuario */}
         <div>
+          <div style={{ fontSize: '0.875rem', fontWeight: 700, color: '#1e293b', marginBottom: '0.75rem' }}>Crear Usuario</div>
           <input type="text" name="nombre" value={form.nombre} onChange={handleChange} placeholder="Nombre completo *" className="input-text" />
           <input type="text" name="usuario" value={form.usuario} onChange={handleChange} placeholder="Usuario *" className="input-text" />
           <input type="password" name="password" value={form.password} onChange={handleChange} placeholder="Contraseña *" className="input-text" />
@@ -570,10 +557,9 @@ const AdminView = ({ navigateTo }) => {
           </select>
           {adminError && <div className="error-message">{adminError}</div>}
           {adminSuccess && <div style={{ background: '#d1fae5', border: '2px solid #34d399', color: '#065f46', padding: '0.75rem', borderRadius: '0.5rem', marginBottom: '1rem', textAlign: 'center', fontWeight: 600 }}>{adminSuccess}</div>}
-          <button onClick={handleCrear} disabled={loading} className="btn btn-primary btn-large">{loading ? 'Creando...' : 'Crear Vendedor'}</button>
+          <button onClick={handleCrear} disabled={loading} className="btn btn-primary btn-large">{loading ? 'Creando...' : 'Crear Usuario'}</button>
           <button onClick={() => navigateTo('/Historial')} className="btn btn-secondary btn-large" style={{ marginTop: '0.75rem' }}>Ver Historial del Dia</button>
           <button onClick={() => navigateTo('/Status')} className="btn btn-secondary btn-large" style={{ marginTop: '0.5rem' }}>Estado del Sistema</button>
-          <button onClick={() => navigateTo('/')} className="btn btn-secondary btn-large" style={{ marginTop: '0.5rem' }}>Volver</button>
         </div>
       </div>
     </div>
@@ -934,17 +920,60 @@ function App() {
     try {
       const response = await fetch(`${API_URL}/api/auth/login`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ usuario: usuario.trim(), password: password.trim() }) });
       const data = await response.json();
-      if (data.success) { setLoggedInVendor(data.vendedor); sessionStorage.setItem('vendedor_session', JSON.stringify(data.vendedor)); navigateTo('/Vendedores'); }
-      else { setLoginError(data.message || 'Error en el login'); }
+      if (data.success) {
+        // Guardar token y datos del usuario en sessionStorage
+        sessionStorage.setItem('vendedor_session', JSON.stringify(data.vendedor));
+        sessionStorage.setItem('auth_token', data.token);
+        setLoggedInVendor(data.vendedor);
+        // Redirigir según rol
+        if (data.vendedor.rol === 'admin') {
+          navigateTo('/Admin');
+        } else {
+          navigateTo('/Vendedores');
+        }
+      } else {
+        setLoginError(data.message || 'Error en el login');
+      }
     } catch (error) { console.error('Error en login:', error); setLoginError('Error de conexión con el servidor'); }
   };
 
-  const handleLogout = () => { setLoggedInVendor(null); setUsuario(''); setPassword(''); sessionStorage.removeItem('vendedor_session'); navigateTo('/'); };
+  const handleLogout = () => {
+    setLoggedInVendor(null);
+    setUsuario('');
+    setPassword('');
+    sessionStorage.removeItem('vendedor_session');
+    sessionStorage.removeItem('auth_token');
+    navigateTo('/');
+  };
 
   const sellerProps = { loggedInVendor, handleLogout, numeroActual, queueWithAccount, queueWithoutAccount, callNext, repeatCurrent, skipCurrent, calledNumbers };
 
   const renderView = () => {
-    if (currentPath === '/Admin') return <AdminView navigateTo={navigateTo} />;
+    if (currentPath === '/Admin') {
+      // Solo admins pueden acceder a /Admin
+      if (!loggedInVendor) {
+        return <LoginView usuario={usuario} password={password} setUsuario={setUsuario} setPassword={setPassword} handleLogin={handleLogin} loginError={loginError} />;
+      }
+      if (loggedInVendor.rol !== 'admin') {
+        return (
+          <div className="view-container view-login">
+            <div className="card card-login" style={{ maxWidth: '28rem', textAlign: 'center' }}>
+              <Header />
+              <div style={{ padding: '2rem 1rem' }}>
+                <svg style={{ width: 56, height: 56, color: '#ef4444', margin: '0 auto 1rem' }} fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M18.364 18.364A9 9 0 005.636 5.636m12.728 12.728A9 9 0 015.636 5.636m12.728 12.728L5.636 5.636" />
+                </svg>
+                <h2 style={{ fontSize: '1.25rem', fontWeight: 700, color: '#1e293b', marginBottom: '0.5rem' }}>Acceso denegado</h2>
+                <p style={{ color: '#64748b', marginBottom: '1.5rem' }}>No tenés permisos de administrador.</p>
+                <button onClick={() => navigateTo('/Vendedores')} className="btn btn-primary btn-large">Volver al panel</button>
+                <button onClick={handleLogout} className="btn btn-secondary btn-large" style={{ marginTop: '0.75rem' }}>Cerrar sesión</button>
+              </div>
+            </div>
+          </div>
+        );
+      }
+      return <AdminView loggedInVendor={loggedInVendor} handleLogout={handleLogout} navigateTo={navigateTo} />;
+    }
     if (currentPath === '/Clientes') return <ClientView takeNumber={takeNumber} showTicket={showTicket} />;
     if (currentPath === '/Mostrador') return <MostradorView />;
     if (currentPath === '/Status') return <StatusView />;
@@ -952,9 +981,14 @@ function App() {
     if (currentPath === '/Display') return <DisplayView numeroActual={numeroActual} queueWithAccount={queueWithAccount} queueWithoutAccount={queueWithoutAccount} calledNumbers={calledNumbers} flashDisplay={flashDisplay} />;
     if (currentPath === '/Vendedores') {
       if (!loggedInVendor) return <LoginView usuario={usuario} password={password} setUsuario={setUsuario} setPassword={setPassword} handleLogin={handleLogin} loginError={loginError} />;
+      // Si un admin llega a /Vendedores, redirigir a /Admin
+      if (loggedInVendor.rol === 'admin') { navigateTo('/Admin'); return null; }
       return <SellerView {...sellerProps} />;
     }
-    if (loggedInVendor) { navigateTo('/Vendedores'); return <SellerView {...sellerProps} />; }
+    if (loggedInVendor) {
+      if (loggedInVendor.rol === 'admin') { navigateTo('/Admin'); return null; }
+      navigateTo('/Vendedores'); return <SellerView {...sellerProps} />;
+    }
     return <LoginView usuario={usuario} password={password} setUsuario={setUsuario} setPassword={setPassword} handleLogin={handleLogin} loginError={loginError} />;
   };
 
